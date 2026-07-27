@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
-import 'package:bpsc_prep/features/home/domain/models/subject.dart';
-import '../widgets/practice_option_tile.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../../../core/database/models/subject_model.dart';
+import '../widgets/practice_option_tile.dart';
 
 class SubjectDetailsPage extends StatelessWidget {
-  final Subject subject;
+  final SubjectModel subject;
 
   const SubjectDetailsPage({
     super.key,
@@ -37,10 +37,12 @@ class SubjectDetailsPage extends StatelessWidget {
               icon: Icons.menu_book,
               title: 'Practice by Chapter',
               subtitle: 'Practice chapter-wise questions',
-              onTap: () {context.push( '/chapters',
-                      extra: subject,
-                      );
-                },
+              onTap: () {
+                context.push(
+                  '/chapters',
+                  extra: subject,
+                );
+              },
             ),
 
             PracticeOptionTile(

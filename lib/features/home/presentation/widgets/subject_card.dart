@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 
-import '../../domain/models/subject.dart';
+import '../../../../core/database/models/subject_model.dart';
 
 class SubjectCard extends StatelessWidget {
-  final Subject subject;
+  final SubjectModel subject;
   final VoidCallback? onTap;
 
   const SubjectCard({
@@ -11,6 +11,23 @@ class SubjectCard extends StatelessWidget {
     required this.subject,
     this.onTap,
   });
+
+  IconData _getIcon(String iconName) {
+    switch (iconName) {
+      case 'history':
+        return Icons.history_edu;
+      case 'public':
+        return Icons.public;
+      case 'gavel':
+        return Icons.gavel;
+      case 'account_balance':
+        return Icons.account_balance;
+      case 'science':
+        return Icons.science;
+      default:
+        return Icons.menu_book;
+    }
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -24,9 +41,9 @@ class SubjectCard extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(
-               subject.icon,
-               style: const TextStyle(fontSize: 34),
+              Icon(
+                _getIcon(subject.icon),
+                size: 36,
               ),
 
               const SizedBox(height: 12),
@@ -44,17 +61,6 @@ class SubjectCard extends StatelessWidget {
               ),
 
               const Spacer(),
-
-            //   LinearProgressIndicator(
-            //     value: subject.progress,
-            //   ),
-
-              const SizedBox(height: 6),
-
-              // Text(
-              //   '${(subject.progress * 100).toInt()}% Completed',
-              //   style: Theme.of(context).textTheme.labelSmall,
-              // ),
             ],
           ),
         ),

@@ -1,11 +1,12 @@
 import 'package:flutter/material.dart';
-import 'package:bpsc_prep/features/home/domain/models/subject.dart';
-import 'package:bpsc_prep/features/quiz/data/repositories/chapter_repository_impl.dart';
-import 'package:bpsc_prep/features/quiz/presentation/widgets/chapter_card.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../../../core/database/models/subject_model.dart';
+import '../../data/repositories/chapter_repository_impl.dart';
+import '../widgets/chapter_card.dart';
+
 class ChapterListPage extends StatelessWidget {
-  final Subject subject;
+  final SubjectModel subject;
 
   const ChapterListPage({
     super.key,
@@ -27,14 +28,14 @@ class ChapterListPage extends StatelessWidget {
         itemBuilder: (context, index) {
           final chapter = chapters[index];
 
-         return ChapterCard(
+          return ChapterCard(
             chapter: chapter,
             onTap: () {
-                context.push(
+              context.push(
                 '/study-mode',
                 extra: chapter,
-                );
-             },
+              );
+            },
           );
         },
       ),
