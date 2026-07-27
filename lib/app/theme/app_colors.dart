@@ -20,6 +20,29 @@ class AppColors {
   static const Color textPrimary = Color(0xFF1A1A1A);
   static const Color textSecondary = Color(0xFF666666);
 
+  // Dark Colors
+
+static const Color darkBackground = Color(0xFF0F172A);
+
+static const Color darkSurface = Color(0xFF1E293B);
+
+static const Color darkTextPrimary = Colors.white;
+
+static const Color darkTextSecondary = Color(0xFFCBD5E1);
+
   // Other Colors
   static const Color divider = Color(0xFFE5E7EB);
+  // Add these below divider
+
+static const Color border = Color(0xFFE5E7EB);
+
+static const Color correct = success;
+static const Color incorrect = error;
+static const Color skipped = warning;
+
+static const Color shadow = Color(0x14000000);
+
+static const Color disabled = Color(0xFFBDBDBD);
+
+static const Color cardBackground = Colors.white;
 }
