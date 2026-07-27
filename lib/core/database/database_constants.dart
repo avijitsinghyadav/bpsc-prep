@@ -2,7 +2,7 @@ class DatabaseConstants {
   DatabaseConstants._();
 
   static const String databaseName = 'bpsc_prep.db';
-  static const int databaseVersion = 1;
+  static const int databaseVersion = 4;
 
   // Tables
   static const String questionsTable = 'questions';
@@ -39,9 +39,16 @@ class DatabaseConstants {
   static const String chapterName = 'name';
 
   // User Progress
-  static const String selectedOption = 'selected_option';
-  static const String bookmarked = 'bookmarked';
-  static const String lastAttempted = 'last_attempted';
-  static const String attempts = 'attempts';
-  static const String correctAttempts = 'correct_attempts';
+  // User Progress
+static const String questionId = 'question_id';
+static const String selectedOption = 'selected_option';
+static const String bookmarked = 'bookmarked';
+static const String lastAttempted = 'last_attempted';
+static const String attempts = 'attempts';
+static const String correctAttempts = 'correct_attempts';
+static const String icon = 'icon';
+static const String displayOrder = 'display_order';
+static const String questionCount = 'question_count';
+static const String source = 'source';
+
 }
