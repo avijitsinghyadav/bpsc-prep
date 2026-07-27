@@ -26,6 +26,7 @@ class AppDatabase {
       dbPath,
       DatabaseConstants.databaseName,
     );
+    print('Database path: $path');
 
     return openDatabase(
       path,

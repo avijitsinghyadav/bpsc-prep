@@ -4,6 +4,7 @@ import 'database_constants.dart';
 
 class Migrations {
   static Future<void> onCreate(Database db, int version) async {
+    print('Creating SQLite database...');
     await db.execute('''
       CREATE TABLE ${DatabaseConstants.questionsTable} (
 
@@ -77,6 +78,7 @@ class Migrations {
 
       );
     ''');
+    print('SQLite database created successfully.');
   }
 
   static Future<void> onUpgrade(
