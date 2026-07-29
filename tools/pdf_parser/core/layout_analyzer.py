@@ -1,6 +1,5 @@
 import fitz
 
-
 class LayoutAnalyzer:
 
     def __init__(self, pdf_path):
@@ -39,4 +38,25 @@ class LayoutAnalyzer:
         left.sort(key=lambda b: b["y"])
         right.sort(key=lambda b: b["y"])
 
-        return left + right
+        ordered = left + right
+
+        # -------- TEMP DEBUG --------
+        for item in ordered:
+            txt = item["text"].replace("\n", " ")
+            if (
+                "GENERAL GEOGRAPHY" in txt.upper()
+                or "GENERAL SCIENCE" in txt.upper()
+                or "INDIAN POLITY" in txt.upper()
+                or "ENVIRONMENT" in txt.upper()
+                or "ECONOMIC" in txt.upper()
+            ):
+                print("\n" + "=" * 100)
+                print(f"PAGE {page_number + 1}")
+                print("=" * 100)
+
+                for row in ordered:
+                    print(row["text"])
+                break
+        # ----------------------------
+
+        return ordered

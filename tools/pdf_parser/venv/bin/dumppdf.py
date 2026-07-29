@@ -1,4 +1,4 @@
-#!/Users/avijitsinghyadav/Development/bpsc_prep/tools/pdf_parser/venv/bin/python3
+#!/Users/avijitsinghyadav/Development/bpsc_prep/tools/pdf_parser/venv/bin/python3.14
 """Extract pdf structure in XML format"""
 
 import logging

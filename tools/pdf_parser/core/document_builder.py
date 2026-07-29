@@ -1,6 +1,6 @@
 from core.layout_analyzer import LayoutAnalyzer
 from core.text_cleaner import TextCleaner
-from config import DEBUG, DEBUG_PAGES
+from config import DEBUG, DEBUG_PAGES, START_PAGE
 
 
 class DocumentBuilder:
@@ -15,13 +15,27 @@ class DocumentBuilder:
 
         total_pages = len(self.layout.doc)
 
+        # Determine page range
         if DEBUG:
-            total_pages = min(total_pages, DEBUG_PAGES)
+            start_page = START_PAGE
+            end_page = min(start_page + DEBUG_PAGES, total_pages)
+        else:
+            start_page = 0
+            end_page = total_pages
 
+        # Debug prints
+        print(f"Total PDF Pages : {total_pages}")
+        print(f"DEBUG           : {DEBUG}")
+        print(f"Processing      : {start_page + 1} -> {end_page}")
 
-        for page_number in range(total_pages):
+        for page_number in range(start_page, end_page):
 
-            print(f"Processing Page {page_number + 1}/{total_pages}")
+            if (
+                page_number == start_page
+                or (page_number + 1) % 25 == 0
+                or page_number == end_page - 1
+            ):
+                print(f"Processing Page {page_number + 1}/{total_pages}")
 
             blocks = self.layout.get_ordered_blocks(page_number)
 

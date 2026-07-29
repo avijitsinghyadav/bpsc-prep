@@ -7,7 +7,11 @@ OUTPUT_DIR = BASE_DIR / "output"
 IMAGE_DIR = OUTPUT_DIR / "images"
 
 PDF_FILE = INPUT_DIR / "BPSC_PYQ_2026.pdf"
-DOCUMENT_FILE = OUTPUT_DIR / "document.txt"
+# Debug Settings
+DEBUG = False
 
-DEBUG = True
-DEBUG_PAGES = 10
+# Zero-based page index
+# PDF page 5 = index 4
+START_PAGE = 4
+
+DEBUG_PAGES = 15
