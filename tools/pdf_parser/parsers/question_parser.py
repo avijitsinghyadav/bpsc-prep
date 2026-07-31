@@ -6,6 +6,8 @@ from core.rules import (
     OPTION_PREFIX_PATTERN,
     OPTION_SPLIT_PATTERN,
     QUESTION_NUMBER_PATTERN,
+    SPLIT_ANSWER_DISPUTED_PATTERN,
+    SPLIT_ANSWER_OPTION_PATTERN,
 )
 
 from models.answer_status import AnswerStatus
@@ -178,6 +180,11 @@ class QuestionParser:
     def parse_answer(self, question: Question, state: ParserState) -> None:
         """
         Extract the normalized answer.
+
+        Handles both:
+        - Inline answers, e.g. "Ans. (a)", "Ans (b)", "Ans. (*)"
+        - Split-line answers (Failure Mode F5), e.g. "Ans." / "Ans.-" on its
+          own line with the option letter (or "(*)") on the next line.
         """
         if state.index >= len(state.lines):
             return
@@ -197,8 +204,37 @@ class QuestionParser:
         if match:
             question.answer = match.group(1).lower()
             question.answer_status = AnswerStatus.VALID
+            state.index += 1
+            return
 
+        # No option letter on the "Ans." line itself. Consume this line
+        # regardless of what follows, so it can never leak into the
+        # explanation (requirement: the answer line must not be included in
+        # the explanation), then look at the very next line for the
+        # split-off option letter or disputed marker.
         state.index += 1
+
+        if state.index >= len(state.lines):
+            return
+
+        next_line = state.lines[state.index].strip()
+
+        if SPLIT_ANSWER_DISPUTED_PATTERN.match(next_line):
+            question.answer_status = AnswerStatus.DISPUTED
+            state.index += 1
+            return
+
+        next_match = SPLIT_ANSWER_OPTION_PATTERN.match(next_line)
+
+        if next_match:
+            question.answer = next_match.group(1).lower()
+            question.answer_status = AnswerStatus.VALID
+            state.index += 1
+            return
+
+        # Next line isn't a bare option letter or disputed marker — leave
+        # answer_status at its default (MISSING) rather than guessing, and
+        # do not consume the next line; it belongs to the explanation.
 
     # ---------------------------------------------------------
     # Explanation

@@ -1,6 +1,7 @@
 from core.layout_analyzer import LayoutAnalyzer
 from core.text_cleaner import TextCleaner
 from config import DEBUG, DEBUG_PAGES, START_PAGE
+from parsers.index_harvester import format_page_marker
 
 
 class DocumentBuilder:
@@ -50,6 +51,17 @@ class DocumentBuilder:
 
             page_text = "\n".join(page_lines)
 
-            document.append(page_text)
+            # A page-boundary marker, added after cleaning (so it can never
+            # be touched by HEADER_PATTERNS and can never collide with real
+            # content). This is the only place page identity is available
+            # -- everything downstream currently joins pages into one
+            # string with no other way to recover which page a line came
+            # from. StructureParser uses it solely to activate subjects
+            # that have no chapter/topic text to match against in the TOC
+            # (e.g. "Environment & Ecology"); it plays no role for the
+            # other 8 subjects, which continue to be detected from heading
+            # text exactly as before.
+            page_number_printed = page_number + 1
+            document.append(f"{format_page_marker(page_number_printed)}\n{page_text}")
 
         return "\n\n".join(document)

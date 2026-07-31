@@ -4,6 +4,7 @@ from pathlib import Path
 from config import PDF_FILE, OUTPUT_DIR
 from core.document_builder import DocumentBuilder
 from exporters.json_exporter import JsonExporter
+from parsers.back_reference_resolver import resolve_back_references
 from parsers.question_parser import QuestionParser
 from parsers.structure_parser import StructureParser
 from report.parser_report import ParserReport
@@ -45,6 +46,12 @@ def main():
     ]
 
     print(f"Questions Parsed : {len(questions)}")
+
+    # ------------------------------------------------------------------
+    # Back-Reference Resolution (Failure Mode F8)
+    # ------------------------------------------------------------------
+
+    resolve_back_references(questions)
 
     # ------------------------------------------------------------------
     # Validation
