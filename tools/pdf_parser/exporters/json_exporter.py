@@ -17,6 +17,7 @@ class JsonExporter:
     ) -> None:
 
         data = []
+        verified_data = []
 
         for question in questions:
 
@@ -36,12 +37,23 @@ class JsonExporter:
 
             data.append(item)
 
-        Path(output_file).parent.mkdir(
+            # Verified MCQ
+            if (
+                len(question.options) in (4, 5)
+                and question.question.strip()
+                and question.answer.strip().lower() in ("a", "b", "c", "d", "e")
+            ):
+                verified_data.append(item)
+
+        output_path = Path(output_file)
+
+        output_path.parent.mkdir(
             parents=True,
             exist_ok=True,
         )
 
-        with open(output_file, "w", encoding="utf-8") as file:
+        # Export all questions
+        with open(output_path, "w", encoding="utf-8") as file:
 
             json.dump(
                 data,
@@ -49,3 +61,23 @@ class JsonExporter:
                 indent=4,
                 ensure_ascii=False,
             )
+
+        # Export verified questions
+        verified_path = output_path.with_name("questions_verified.json")
+
+        with open(verified_path, "w", encoding="utf-8") as file:
+
+            json.dump(
+                verified_data,
+                file,
+                indent=4,
+                ensure_ascii=False,
+            )
+
+        print("\n" + "=" * 60)
+        print("EXPORT SUMMARY")
+        print("=" * 60)
+        print(f"Total Questions      : {len(data)}")
+        print(f"Verified Questions   : {len(verified_data)}")
+        print(f"Rejected Questions   : {len(data) - len(verified_data)}")
+        print("=" * 60)

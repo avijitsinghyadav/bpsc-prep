@@ -31,6 +31,37 @@ class QuestionParser:
 
         state = ParserState(lines=block.lines)
 
+        if block.lines and block.lines[0].startswith("5."):
+            print("\n" + "=" * 80)
+            print("RAW QUESTION BLOCK")
+            print("=" * 80)
+            print("Subject :", block.context.subject)
+            print("Chapter :", block.context.chapter)
+            print()
+
+            for line in block.lines:
+                print(repr(line))
+
+            print("=" * 80)
+
+        # ---------- DEBUG ----------
+
+        if (
+            block.context.subject == "Indian History"
+            and block.lines
+            and block.lines[0].startswith("5.")
+        ):
+            print("\n" + "=" * 80)
+            print("RAW BLOCK")
+            print("=" * 80)
+
+            for i, line in enumerate(block.lines):
+                print(f"{i:02d}: {repr(line)}")
+
+            print("=" * 80)
+
+        # ---------------------------
+
         self.parse_number(question, state)
         self.parse_question(question, state)
         self.parse_options(question, state)

@@ -5,7 +5,7 @@ from config import PDF_FILE, OUTPUT_DIR
 from core.document_builder import DocumentBuilder
 from exporters.json_exporter import JsonExporter
 from parsers.question_parser import QuestionParser
-from parsers.structure_parser_v1 import StructureParser
+from parsers.structure_parser import StructureParser
 from report.parser_report import ParserReport
 from report.parser_statistics import ParserStatistics
 from validators.question_validator import QuestionValidator
@@ -20,6 +20,9 @@ def main():
 
     builder = DocumentBuilder(PDF_FILE)
     document = builder.build_document()
+
+    with open("document.txt", "w", encoding="utf-8") as f:
+        f.write(document)
 
     # ------------------------------------------------------------------
     # Structure Parsing
