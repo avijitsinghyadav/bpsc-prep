@@ -1,44 +1,52 @@
-import 'package:path/path.dart';
-import 'package:sqflite/sqflite.dart';
+import 'dart:io';
 
-import 'database_constants.dart';
-import 'migrations.dart';
+import 'package:drift/drift.dart';
+import 'package:drift/native.dart';
+import 'package:path/path.dart' as p;
+import 'package:path_provider/path_provider.dart';
 
-class AppDatabase {
-  AppDatabase._();
+import 'tables/bookmarks.dart';
+import 'tables/chapters.dart';
+import 'tables/dataset_metadata.dart';
+import 'tables/practice_session_questions.dart';
+import 'tables/practice_sessions.dart';
+import 'tables/question_progress.dart';
+import 'tables/questions.dart';
+import 'tables/subjects.dart';
+import 'database_importer.dart';
 
-  static final AppDatabase instance = AppDatabase._();
+part 'app_database.g.dart';
 
-  Database? _database;
-
-  Future<Database> get database async {
-    if (_database != null) return _database!;
-
-    _database = await _initDatabase();
-
-    return _database!;
+@DriftDatabase(
+  tables: [
+    Subjects,
+    Chapters,
+    Questions,
+    QuestionProgress,
+    Bookmarks,
+    PracticeSessions,
+    PracticeSessionQuestions,
+    DatasetMetadata,
+  ],
+)
+class AppDatabase extends _$AppDatabase {
+  AppDatabase() : super(_openConnection()) {
+    _initialize();
   }
 
-  Future<Database> _initDatabase() async {
-    final dbPath = await getDatabasesPath();
-
-    final path = join(
-      dbPath,
-      DatabaseConstants.databaseName,
-    );
-    print('Database path: $path');
-
-    return openDatabase(
-      path,
-      version: DatabaseConstants.databaseVersion,
-      onCreate: Migrations.onCreate,
-      onUpgrade: Migrations.onUpgrade,
-    );
+  Future<void> _initialize() async {
+    await DatabaseImporter(this).importDatabase();
   }
 
-  Future<void> close() async {
-    final db = await database;
-    await db.close();
-    _database = null;
-  }
+  @override
+  int get schemaVersion => 1;
+}
+
+LazyDatabase _openConnection() {
+  return LazyDatabase(() async {
+    final dir = await getApplicationDocumentsDirectory();
+    final file = File(p.join(dir.path, 'bpsc_prep.db'));
+
+    return NativeDatabase.createInBackground(file);
+  });
 }

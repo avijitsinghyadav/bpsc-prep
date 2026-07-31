@@ -6,12 +6,16 @@ class QuestionModel extends Question {
     required super.subjectId,
     required super.chapterId,
     required super.question,
-    required super.options,
-    required super.correctAnswerIndex,
+    required super.optionA,
+    required super.optionB,
+    required super.optionC,
+    required super.optionD,
+    required super.correctAnswer,
     required super.explanation,
     super.imagePath,
-    super.examYear,
-    super.examName,
+    super.year,
+    super.exam,
+    super.isPreviousYear,
   });
 
   factory QuestionModel.fromMap(Map<String, dynamic> map) {
@@ -20,17 +24,17 @@ class QuestionModel extends Question {
       subjectId: map['subject_id'] as int,
       chapterId: map['chapter_id'] as int,
       question: map['question'] as String,
-      options: [
-        map['option_a'] as String,
-        map['option_b'] as String,
-        map['option_c'] as String,
-        map['option_d'] as String,
-      ],
-      correctAnswerIndex: map['correct_answer_index'] as int,
+      optionA: map['option_a'] as String,
+      optionB: map['option_b'] as String,
+      optionC: map['option_c'] as String,
+      optionD: map['option_d'] as String,
+      correctAnswer: map['correct_answer'] as String,
       explanation: map['explanation'] as String? ?? '',
       imagePath: map['image_path'] as String?,
-      examYear: map['exam_year'] as int?,
-      examName: map['exam_name'] as String?,
+      year: map['year'] as int?,
+      exam: map['exam'] as String?,
+      isPreviousYear: map['is_previous_year'] == 1 ||
+          map['is_previous_year'] == true,
     );
   }
 
@@ -40,15 +44,16 @@ class QuestionModel extends Question {
       'subject_id': subjectId,
       'chapter_id': chapterId,
       'question': question,
-      'option_a': options[0],
-      'option_b': options[1],
-      'option_c': options[2],
-      'option_d': options[3],
-      'correct_answer_index': correctAnswerIndex,
+      'option_a': optionA,
+      'option_b': optionB,
+      'option_c': optionC,
+      'option_d': optionD,
+      'correct_answer': correctAnswer,
       'explanation': explanation,
       'image_path': imagePath,
-      'exam_year': examYear,
-      'exam_name': examName,
+      'year': year,
+      'exam': exam,
+      'is_previous_year': isPreviousYear,
     };
   }
 }

@@ -5,28 +5,60 @@ class Question {
 
   final String question;
 
-  final List<String> options;
+  final String optionA;
+  final String optionB;
+  final String optionC;
+  final String optionD;
 
-  final int correctAnswerIndex;
+  /// "A", "B", "C", "D"
+  final String correctAnswer;
 
   final String explanation;
 
   final String? imagePath;
 
-  final int? examYear;
+  final int? year;
 
-  final String? examName;
+  final String? exam;
+
+  final bool isPreviousYear;
 
   const Question({
     required this.id,
     required this.subjectId,
     required this.chapterId,
     required this.question,
-    required this.options,
-    required this.correctAnswerIndex,
+    required this.optionA,
+    required this.optionB,
+    required this.optionC,
+    required this.optionD,
+    required this.correctAnswer,
     required this.explanation,
     this.imagePath,
-    this.examYear,
-    this.examName,
+    this.year,
+    this.exam,
+    this.isPreviousYear = false,
   });
+
+  List<String> get options => [
+        optionA,
+        optionB,
+        optionC,
+        optionD,
+      ];
+
+  int get correctAnswerIndex {
+    switch (correctAnswer.toUpperCase()) {
+      case 'A':
+        return 0;
+      case 'B':
+        return 1;
+      case 'C':
+        return 2;
+      case 'D':
+        return 3;
+      default:
+        return -1;
+    }
+  }
 }

@@ -1,0 +1,965 @@
+{
+  "genuine_heading_boundary_no_content": [
+    {
+      "index": 215,
+      "question_number": 6,
+      "subject": "Bihar : State Based Questions",
+      "chapter": "l Energy Resources\u0001",
+      "topic": "OIN @APNAPDFS",
+      "raw_block_lines": [
+        "The founder of Vikramashila Education Center is -",
+        "(a) Devpal (b) Dharmpal",
+        "(c) Nayanpal (d) Narendra Pal",
+        "43rd B.P.S.C. (Pre) 1999",
+        "Ans. (b)",
+        "See the explanation of the above question."
+      ],
+      "chain": [
+        {
+          "hop": 215,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": false,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "Vikramshila University in Bihar :",
+          "topic_noise_detected": true
+        }
+      ],
+      "hop_context": [
+        {
+          "index": 215,
+          "question_number": 6,
+          "topic": "OIN @APNAPDFS",
+          "raw_lines": [
+            "The founder of Vikramashila Education Center is -",
+            "(a) Devpal (b) Dharmpal",
+            "(c) Nayanpal (d) Narendra Pal",
+            "43rd B.P.S.C. (Pre) 1999",
+            "Ans. (b)",
+            "See the explanation of the above question."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 551,
+      "question_number": 4,
+      "subject": "Bihar : State Based Questions",
+      "chapter": "l Energy Resources\u0001",
+      "topic": "OIN @APNAPDFS",
+      "raw_block_lines": [
+        "The Indian National Congress was founded by-",
+        "(a) A. O. Hume (b) Mahatma Gandhi",
+        "(c) Sachidananda Sinha (d) None of these",
+        "44th B.P.S.C. (Pre) 2000",
+        "Ans. (a)",
+        "See the explanation of the above question."
+      ],
+      "chain": [
+        {
+          "hop": 551,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": false,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "Madras Mahajan Sabha M. Veeraraghavachariar Indian National Congress",
+          "topic_noise_detected": true
+        }
+      ],
+      "hop_context": [
+        {
+          "index": 551,
+          "question_number": 4,
+          "topic": "OIN @APNAPDFS",
+          "raw_lines": [
+            "The Indian National Congress was founded by-",
+            "(a) A. O. Hume (b) Mahatma Gandhi",
+            "(c) Sachidananda Sinha (d) None of these",
+            "44th B.P.S.C. (Pre) 2000",
+            "Ans. (a)",
+            "See the explanation of the above question."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 552,
+      "question_number": 5,
+      "subject": "Bihar : State Based Questions",
+      "chapter": "l Energy Resources\u0001",
+      "topic": "OIN @APNAPDFS",
+      "raw_block_lines": [
+        "Who was the founder of the Indian National Congress?",
+        "(a) William Adam",
+        "(b) A. O. Hume",
+        "(c) Rashbehari Bose",
+        "(d) Motilal Nehru",
+        "(e) None of the above/More than one of the above",
+        "65th B.P.S.C. (Pre) 2019",
+        "Ans. (b)",
+        "See the explanation of the above question."
+      ],
+      "chain": [
+        {
+          "hop": 552,
+          "reason": "continue",
+          "target_index": 551
+        },
+        {
+          "hop": 551,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": false,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "Madras Mahajan Sabha M. Veeraraghavachariar Indian National Congress",
+          "topic_noise_detected": true
+        }
+      ],
+      "hop_context": [
+        {
+          "index": 552,
+          "question_number": 5,
+          "topic": "OIN @APNAPDFS",
+          "raw_lines": [
+            "Who was the founder of the Indian National Congress?",
+            "(a) William Adam",
+            "(b) A. O. Hume",
+            "(c) Rashbehari Bose",
+            "(d) Motilal Nehru",
+            "(e) None of the above/More than one of the above",
+            "65th B.P.S.C. (Pre) 2019",
+            "Ans. (b)",
+            "See the explanation of the above question."
+          ]
+        },
+        {
+          "index": 551,
+          "question_number": 4,
+          "topic": "OIN @APNAPDFS",
+          "raw_lines": [
+            "The Indian National Congress was founded by-",
+            "(a) A. O. Hume (b) Mahatma Gandhi",
+            "(c) Sachidananda Sinha (d) None of these",
+            "44th B.P.S.C. (Pre) 2000",
+            "Ans. (a)",
+            "See the explanation of the above question."
+          ]
+        },
+        {
+          "index": 551,
+          "question_number": 4,
+          "topic": "OIN @APNAPDFS",
+          "raw_lines": [
+            "The Indian National Congress was founded by-",
+            "(a) A. O. Hume (b) Mahatma Gandhi",
+            "(c) Sachidananda Sinha (d) None of these",
+            "44th B.P.S.C. (Pre) 2000",
+            "Ans. (a)",
+            "See the explanation of the above question."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 553,
+      "question_number": 6,
+      "subject": "Bihar : State Based Questions",
+      "chapter": "l Energy Resources\u0001",
+      "topic": "OIN @APNAPDFS",
+      "raw_block_lines": [
+        "The founder of the Indian National Congress was a :",
+        "(a) Civil Servant (b) Scientist",
+        "(c) Social Worker (d) Commander",
+        "43rd B.P.S.C. (Pre) 1999",
+        "Ans. (a)",
+        "See the explanation of the above question."
+      ],
+      "chain": [
+        {
+          "hop": 553,
+          "reason": "continue",
+          "target_index": 552
+        },
+        {
+          "hop": 552,
+          "reason": "continue",
+          "target_index": 551
+        },
+        {
+          "hop": 551,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": false,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "Madras Mahajan Sabha M. Veeraraghavachariar Indian National Congress",
+          "topic_noise_detected": true
+        }
+      ],
+      "hop_context": [
+        {
+          "index": 553,
+          "question_number": 6,
+          "topic": "OIN @APNAPDFS",
+          "raw_lines": [
+            "The founder of the Indian National Congress was a :",
+            "(a) Civil Servant (b) Scientist",
+            "(c) Social Worker (d) Commander",
+            "43rd B.P.S.C. (Pre) 1999",
+            "Ans. (a)",
+            "See the explanation of the above question."
+          ]
+        },
+        {
+          "index": 552,
+          "question_number": 5,
+          "topic": "OIN @APNAPDFS",
+          "raw_lines": [
+            "Who was the founder of the Indian National Congress?",
+            "(a) William Adam",
+            "(b) A. O. Hume",
+            "(c) Rashbehari Bose",
+            "(d) Motilal Nehru",
+            "(e) None of the above/More than one of the above",
+            "65th B.P.S.C. (Pre) 2019",
+            "Ans. (b)",
+            "See the explanation of the above question."
+          ]
+        },
+        {
+          "index": 552,
+          "question_number": 5,
+          "topic": "OIN @APNAPDFS",
+          "raw_lines": [
+            "Who was the founder of the Indian National Congress?",
+            "(a) William Adam",
+            "(b) A. O. Hume",
+            "(c) Rashbehari Bose",
+            "(d) Motilal Nehru",
+            "(e) None of the above/More than one of the above",
+            "65th B.P.S.C. (Pre) 2019",
+            "Ans. (b)",
+            "See the explanation of the above question."
+          ]
+        },
+        {
+          "index": 551,
+          "question_number": 4,
+          "topic": "OIN @APNAPDFS",
+          "raw_lines": [
+            "The Indian National Congress was founded by-",
+            "(a) A. O. Hume (b) Mahatma Gandhi",
+            "(c) Sachidananda Sinha (d) None of these",
+            "44th B.P.S.C. (Pre) 2000",
+            "Ans. (a)",
+            "See the explanation of the above question."
+          ]
+        },
+        {
+          "index": 551,
+          "question_number": 4,
+          "topic": "OIN @APNAPDFS",
+          "raw_lines": [
+            "The Indian National Congress was founded by-",
+            "(a) A. O. Hume (b) Mahatma Gandhi",
+            "(c) Sachidananda Sinha (d) None of these",
+            "44th B.P.S.C. (Pre) 2000",
+            "Ans. (a)",
+            "See the explanation of the above question."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 554,
+      "question_number": 7,
+      "subject": "Bihar : State Based Questions",
+      "chapter": "l Energy Resources\u0001",
+      "topic": "OIN @APNAPDFS",
+      "raw_block_lines": [
+        "The first conference of Indian National Congress was",
+        "held at\u2013",
+        "(a) Kolkata (b) Lahore",
+        "(c) Mumbai (d) Pune",
+        "42nd B.P.S.C. (Pre) 1997",
+        "Ans. (c)",
+        "See the explanation of the above question."
+      ],
+      "chain": [
+        {
+          "hop": 554,
+          "reason": "continue",
+          "target_index": 553
+        },
+        {
+          "hop": 553,
+          "reason": "continue",
+          "target_index": 552
+        },
+        {
+          "hop": 552,
+          "reason": "continue",
+          "target_index": 551
+        },
+        {
+          "hop": 551,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": false,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "Madras Mahajan Sabha M. Veeraraghavachariar Indian National Congress",
+          "topic_noise_detected": true
+        }
+      ],
+      "hop_context": [
+        {
+          "index": 554,
+          "question_number": 7,
+          "topic": "OIN @APNAPDFS",
+          "raw_lines": [
+            "The first conference of Indian National Congress was",
+            "held at\u2013",
+            "(a) Kolkata (b) Lahore",
+            "(c) Mumbai (d) Pune",
+            "42nd B.P.S.C. (Pre) 1997",
+            "Ans. (c)",
+            "See the explanation of the above question."
+          ]
+        },
+        {
+          "index": 553,
+          "question_number": 6,
+          "topic": "OIN @APNAPDFS",
+          "raw_lines": [
+            "The founder of the Indian National Congress was a :",
+            "(a) Civil Servant (b) Scientist",
+            "(c) Social Worker (d) Commander",
+            "43rd B.P.S.C. (Pre) 1999",
+            "Ans. (a)",
+            "See the explanation of the above question."
+          ]
+        },
+        {
+          "index": 553,
+          "question_number": 6,
+          "topic": "OIN @APNAPDFS",
+          "raw_lines": [
+            "The founder of the Indian National Congress was a :",
+            "(a) Civil Servant (b) Scientist",
+            "(c) Social Worker (d) Commander",
+            "43rd B.P.S.C. (Pre) 1999",
+            "Ans. (a)",
+            "See the explanation of the above question."
+          ]
+        },
+        {
+          "index": 552,
+          "question_number": 5,
+          "topic": "OIN @APNAPDFS",
+          "raw_lines": [
+            "Who was the founder of the Indian National Congress?",
+            "(a) William Adam",
+            "(b) A. O. Hume",
+            "(c) Rashbehari Bose",
+            "(d) Motilal Nehru",
+            "(e) None of the above/More than one of the above",
+            "65th B.P.S.C. (Pre) 2019",
+            "Ans. (b)",
+            "See the explanation of the above question."
+          ]
+        },
+        {
+          "index": 552,
+          "question_number": 5,
+          "topic": "OIN @APNAPDFS",
+          "raw_lines": [
+            "Who was the founder of the Indian National Congress?",
+            "(a) William Adam",
+            "(b) A. O. Hume",
+            "(c) Rashbehari Bose",
+            "(d) Motilal Nehru",
+            "(e) None of the above/More than one of the above",
+            "65th B.P.S.C. (Pre) 2019",
+            "Ans. (b)",
+            "See the explanation of the above question."
+          ]
+        },
+        {
+          "index": 551,
+          "question_number": 4,
+          "topic": "OIN @APNAPDFS",
+          "raw_lines": [
+            "The Indian National Congress was founded by-",
+            "(a) A. O. Hume (b) Mahatma Gandhi",
+            "(c) Sachidananda Sinha (d) None of these",
+            "44th B.P.S.C. (Pre) 2000",
+            "Ans. (a)",
+            "See the explanation of the above question."
+          ]
+        },
+        {
+          "index": 551,
+          "question_number": 4,
+          "topic": "OIN @APNAPDFS",
+          "raw_lines": [
+            "The Indian National Congress was founded by-",
+            "(a) A. O. Hume (b) Mahatma Gandhi",
+            "(c) Sachidananda Sinha (d) None of these",
+            "44th B.P.S.C. (Pre) 2000",
+            "Ans. (a)",
+            "See the explanation of the above question."
+          ]
+        }
+      ]
+    }
+  ],
+  "footer_leakage_false_boundary": [
+    {
+      "index": 305,
+      "question_number": 2,
+      "subject": "Bihar : State Based Questions",
+      "chapter": "l Energy Resources\u0001",
+      "topic": "47) General Studies",
+      "raw_block_lines": [
+        "Whom of the following Englishmen did Jahangir",
+        "honour with the title \u2018English Khan\u2019?",
+        "(a) Hawkins (b) Sir Thomas Roe",
+        "(c) Edward Terry (d) None of the above",
+        "40th B.P.S.C. (Pre) 1995",
+        "Ans. (a)",
+        "See the explanation of the above question."
+      ],
+      "chain": [
+        {
+          "hop": 305,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "47) General Studies",
+          "physically_previous_topic": "Jahangir",
+          "topic_noise_detected": true
+        }
+      ],
+      "hop_context": [
+        {
+          "index": 305,
+          "question_number": 2,
+          "topic": "47) General Studies",
+          "raw_lines": [
+            "Whom of the following Englishmen did Jahangir",
+            "honour with the title \u2018English Khan\u2019?",
+            "(a) Hawkins (b) Sir Thomas Roe",
+            "(c) Edward Terry (d) None of the above",
+            "40th B.P.S.C. (Pre) 1995",
+            "Ans. (a)",
+            "See the explanation of the above question."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 381,
+      "question_number": 10,
+      "subject": "Bihar : State Based Questions",
+      "chapter": "l Energy Resources\u0001",
+      "topic": "59) General Studies",
+      "raw_block_lines": [
+        "Who declared \u2018Sati Pratha\u2019 illegal?",
+        "(a) Warren Hastings (b) William Bentinck",
+        "(c) Cornwallis (d) Curzon",
+        "(e) None of the above/More than one of the above",
+        "63rd B.P.S.C. (Pre) 2017",
+        "Ans. (b)",
+        "See the explanation of the above question."
+      ],
+      "chain": [
+        {
+          "hop": 381,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "59) General Studies",
+          "physically_previous_topic": "William Bentinck?",
+          "topic_noise_detected": true
+        }
+      ],
+      "hop_context": [
+        {
+          "index": 381,
+          "question_number": 10,
+          "topic": "59) General Studies",
+          "raw_lines": [
+            "Who declared \u2018Sati Pratha\u2019 illegal?",
+            "(a) Warren Hastings (b) William Bentinck",
+            "(c) Cornwallis (d) Curzon",
+            "(e) None of the above/More than one of the above",
+            "63rd B.P.S.C. (Pre) 2017",
+            "Ans. (b)",
+            "See the explanation of the above question."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 511,
+      "question_number": 6,
+      "subject": "Bihar : State Based Questions",
+      "chapter": "l Energy Resources\u0001",
+      "topic": "OIN @APNAPDFS",
+      "raw_block_lines": [
+        "Who is called the 'Prophet of New India'?",
+        "(a) Raja Ram Mohan Roy",
+        "(b) Dayanand Saraswati",
+        "(c) Dadabhai Naoroji",
+        "(d) More than one of the above",
+        "(e) None of the above",
+        "B.P.S.C. Teacher (11th-12th) 26.08.2023",
+        "Ans. (a)",
+        "See the explanation of the above question."
+      ],
+      "chain": [
+        {
+          "hop": 511,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "The Bengalee Surendranath Banerjee Social and Religious Movement",
+          "topic_noise_detected": true
+        }
+      ],
+      "hop_context": [
+        {
+          "index": 511,
+          "question_number": 6,
+          "topic": "OIN @APNAPDFS",
+          "raw_lines": [
+            "Who is called the 'Prophet of New India'?",
+            "(a) Raja Ram Mohan Roy",
+            "(b) Dayanand Saraswati",
+            "(c) Dadabhai Naoroji",
+            "(d) More than one of the above",
+            "(e) None of the above",
+            "B.P.S.C. Teacher (11th-12th) 26.08.2023",
+            "Ans. (a)",
+            "See the explanation of the above question."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 523,
+      "question_number": 18,
+      "subject": "Bihar : State Based Questions",
+      "chapter": "l Energy Resources\u0001",
+      "topic": "OIN @APNAPDFS",
+      "raw_block_lines": [
+        "Arya Samaj was founded by Swami Dayanand -",
+        "(a) In 1820 AD (b) In 1828 AD",
+        "(c) In 1830 AD (d) In 1875 AD",
+        "B.P.S.C. (CDPO) (Pre) 2005",
+        "Ans. (d)",
+        "See the explanation of the above question."
+      ],
+      "chain": [
+        {
+          "hop": 523,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "78) General Studies",
+          "topic_noise_detected": true
+        }
+      ],
+      "hop_context": [
+        {
+          "index": 523,
+          "question_number": 18,
+          "topic": "OIN @APNAPDFS",
+          "raw_lines": [
+            "Arya Samaj was founded by Swami Dayanand -",
+            "(a) In 1820 AD (b) In 1828 AD",
+            "(c) In 1830 AD (d) In 1875 AD",
+            "B.P.S.C. (CDPO) (Pre) 2005",
+            "Ans. (d)",
+            "See the explanation of the above question."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 524,
+      "question_number": 19,
+      "subject": "Bihar : State Based Questions",
+      "chapter": "l Energy Resources\u0001",
+      "topic": "OIN @APNAPDFS",
+      "raw_block_lines": [
+        "Who established the 'Arya Samaj'?",
+        "(a) Ranade",
+        "(b) Dayanand",
+        "(c) Dayananda Saraswati",
+        "(d) Swami Vivekananda",
+        "(e) None of the above/More than one of the above",
+        "66th B.P.S.C. (Re-Exam) (Pre) 2020",
+        "Ans. (c)",
+        "See the explanation of the above question."
+      ],
+      "chain": [
+        {
+          "hop": 524,
+          "reason": "continue",
+          "target_index": 523
+        },
+        {
+          "hop": 523,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "78) General Studies",
+          "topic_noise_detected": true
+        }
+      ],
+      "hop_context": [
+        {
+          "index": 524,
+          "question_number": 19,
+          "topic": "OIN @APNAPDFS",
+          "raw_lines": [
+            "Who established the 'Arya Samaj'?",
+            "(a) Ranade",
+            "(b) Dayanand",
+            "(c) Dayananda Saraswati",
+            "(d) Swami Vivekananda",
+            "(e) None of the above/More than one of the above",
+            "66th B.P.S.C. (Re-Exam) (Pre) 2020",
+            "Ans. (c)",
+            "See the explanation of the above question."
+          ]
+        },
+        {
+          "index": 523,
+          "question_number": 18,
+          "topic": "OIN @APNAPDFS",
+          "raw_lines": [
+            "Arya Samaj was founded by Swami Dayanand -",
+            "(a) In 1820 AD (b) In 1828 AD",
+            "(c) In 1830 AD (d) In 1875 AD",
+            "B.P.S.C. (CDPO) (Pre) 2005",
+            "Ans. (d)",
+            "See the explanation of the above question."
+          ]
+        },
+        {
+          "index": 523,
+          "question_number": 18,
+          "topic": "OIN @APNAPDFS",
+          "raw_lines": [
+            "Arya Samaj was founded by Swami Dayanand -",
+            "(a) In 1820 AD (b) In 1828 AD",
+            "(c) In 1830 AD (d) In 1875 AD",
+            "B.P.S.C. (CDPO) (Pre) 2005",
+            "Ans. (d)",
+            "See the explanation of the above question."
+          ]
+        }
+      ]
+    }
+  ],
+  "segmentation_fragment": [
+    {
+      "index": 433,
+      "question_number": 3,
+      "subject": "Bihar : State Based Questions",
+      "chapter": "l Energy Resources\u0001",
+      "topic": "OIN @APNAPDFS",
+      "raw_block_lines": [
+        "There was a lack of support from all t",
+        "d",
+        "he",
+        "f",
+        "ssections",
+        "of society a p",
+        "n",
+        "p",
+        "Select the correct answer usin@g tAhe codes given below.",
+        "n",
+        "(a) Only 1 and 2 oi",
+        "J",
+        "(b) Only 2 and 3",
+        "66) General Studies",
+        "(c) All of the above",
+        "(d) None of the above",
+        "69th B.P.S.C. (Pre) 2023",
+        "Ans. (c)",
+        "See the explanation of the above question."
+      ],
+      "chain": [
+        {
+          "hop": 433,
+          "reason": "same_heading_but_empty_previous",
+          "target_index": 432,
+          "target_question_stem": "The rebels did not have a unified programme and ideology",
+          "target_option_count": 0
+        }
+      ],
+      "hop_context": [
+        {
+          "index": 433,
+          "question_number": 3,
+          "topic": "OIN @APNAPDFS",
+          "raw_lines": [
+            "There was a lack of support from all t",
+            "d",
+            "he",
+            "f",
+            "ssections",
+            "of society a p",
+            "n",
+            "p",
+            "Select the correct answer usin@g tAhe codes given below.",
+            "n",
+            "(a) Only 1 and 2 oi",
+            "J",
+            "(b) Only 2 and 3",
+            "66) General Studies",
+            "(c) All of the above",
+            "(d) None of the above",
+            "69th B.P.S.C. (Pre) 2023",
+            "Ans. (c)",
+            "See the explanation of the above question."
+          ]
+        },
+        {
+          "index": 432,
+          "question_number": 2,
+          "topic": "OIN @APNAPDFS",
+          "raw_lines": [
+            "The rebels did not have a unified programme and",
+            "ideology"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 653,
+      "question_number": 1905,
+      "subject": "Bihar : State Based Questions",
+      "chapter": "l Energy Resources\u0001",
+      "topic": "Congress : Banaras, Calcutta and Surat Session",
+      "raw_block_lines": [
+        "The purpose of the resolution was-",
+        "(a) right to make a constitution for themselves but it was",
+        "not done",
+        "(b) to secure self-rule",
+        "(c) responsible government",
+        "(d) self-government",
+        "53rd to 55th B.P.S.C. (Pre) 2011",
+        "Ans. (*)",
+        "See the explanation of the above question."
+      ],
+      "chain": [
+        {
+          "hop": 653,
+          "reason": "same_heading_but_empty_previous",
+          "target_index": 652,
+          "target_question_stem": "Congress passed the \u2018Swaraj\u2019 resolution in the year",
+          "target_option_count": 0
+        }
+      ],
+      "hop_context": [
+        {
+          "index": 653,
+          "question_number": 1905,
+          "topic": "Congress : Banaras, Calcutta and Surat Session",
+          "raw_lines": [
+            "The purpose of the resolution was-",
+            "(a) right to make a constitution for themselves but it was",
+            "not done",
+            "(b) to secure self-rule",
+            "(c) responsible government",
+            "(d) self-government",
+            "53rd to 55th B.P.S.C. (Pre) 2011",
+            "Ans. (*)",
+            "See the explanation of the above question."
+          ]
+        },
+        {
+          "index": 652,
+          "question_number": 3,
+          "topic": "Congress : Banaras, Calcutta and Surat Session",
+          "raw_lines": [
+            "Congress passed the \u2018Swaraj\u2019 resolution in the year"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 1480,
+      "question_number": 17,
+      "subject": "Bihar : State Based Questions",
+      "chapter": "l Energy Resources\u0001",
+      "topic": "OIN @APNAPDFS",
+      "raw_block_lines": [
+        "Who is the Secretary-General of the United nations?",
+        "(a) Kofi Annan (b) U Thant",
+        "(c) Kurt Waldheim (d) None of the above",
+        "47th B.P.S.C. (Pre) 2005",
+        "Ans. (a)",
+        "See the explanation of the above question."
+      ],
+      "chain": [
+        {
+          "hop": 1480,
+          "reason": "same_heading_but_empty_previous",
+          "target_index": 1479,
+          "target_question_stem": "At present, Ant\u00f3nio Guterres is the Secretary-General of the United Nations.",
+          "target_option_count": 0
+        }
+      ],
+      "hop_context": [
+        {
+          "index": 1480,
+          "question_number": 17,
+          "topic": "OIN @APNAPDFS",
+          "raw_lines": [
+            "Who is the Secretary-General of the United nations?",
+            "(a) Kofi Annan (b) U Thant",
+            "(c) Kurt Waldheim (d) None of the above",
+            "47th B.P.S.C. (Pre) 2005",
+            "Ans. (a)",
+            "See the explanation of the above question."
+          ]
+        },
+        {
+          "index": 1479,
+          "question_number": 2006,
+          "topic": "OIN @APNAPDFS",
+          "raw_lines": [
+            "At present, Ant\u00f3nio Guterres is the Secretary-General",
+            "of the United Nations."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 1481,
+      "question_number": 18,
+      "subject": "Bihar : State Based Questions",
+      "chapter": "l Energy Resources\u0001",
+      "topic": "OIN @APNAPDFS",
+      "raw_block_lines": [
+        "Who is the Secretary-General of the United nations?",
+        "(a) Kofi Annan (b) U Thant",
+        "(c) Kurt Waldheim (d) None of the above",
+        "47th B.P.S.C. (Pre) 2005",
+        "Ans. (a)",
+        "See the explanation of the above question."
+      ],
+      "chain": [
+        {
+          "hop": 1481,
+          "reason": "continue",
+          "target_index": 1480
+        },
+        {
+          "hop": 1480,
+          "reason": "same_heading_but_empty_previous",
+          "target_index": 1479,
+          "target_question_stem": "At present, Ant\u00f3nio Guterres is the Secretary-General of the United Nations.",
+          "target_option_count": 0
+        }
+      ],
+      "hop_context": [
+        {
+          "index": 1481,
+          "question_number": 18,
+          "topic": "OIN @APNAPDFS",
+          "raw_lines": [
+            "Who is the Secretary-General of the United nations?",
+            "(a) Kofi Annan (b) U Thant",
+            "(c) Kurt Waldheim (d) None of the above",
+            "47th B.P.S.C. (Pre) 2005",
+            "Ans. (a)",
+            "See the explanation of the above question."
+          ]
+        },
+        {
+          "index": 1480,
+          "question_number": 17,
+          "topic": "OIN @APNAPDFS",
+          "raw_lines": [
+            "Who is the Secretary-General of the United nations?",
+            "(a) Kofi Annan (b) U Thant",
+            "(c) Kurt Waldheim (d) None of the above",
+            "47th B.P.S.C. (Pre) 2005",
+            "Ans. (a)",
+            "See the explanation of the above question."
+          ]
+        },
+        {
+          "index": 1480,
+          "question_number": 17,
+          "topic": "OIN @APNAPDFS",
+          "raw_lines": [
+            "Who is the Secretary-General of the United nations?",
+            "(a) Kofi Annan (b) U Thant",
+            "(c) Kurt Waldheim (d) None of the above",
+            "47th B.P.S.C. (Pre) 2005",
+            "Ans. (a)",
+            "See the explanation of the above question."
+          ]
+        },
+        {
+          "index": 1479,
+          "question_number": 2006,
+          "topic": "OIN @APNAPDFS",
+          "raw_lines": [
+            "At present, Ant\u00f3nio Guterres is the Secretary-General",
+            "of the United Nations."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4383,
+      "question_number": 84,
+      "subject": "Bihar : State Based Questions",
+      "chapter": "l Energy Resources\u0001",
+      "topic": "00) General Studies",
+      "raw_block_lines": [
+        "Bihar was separated from Bengal in-",
+        "(a) 1910 (b) 1912",
+        "(c) 1921 (d) 1947",
+        "42nd B.P.S.C. (Pre) 1997-98",
+        "Ans. (b)",
+        "See the explanation of the above question."
+      ],
+      "chain": [
+        {
+          "hop": 4383,
+          "reason": "same_heading_but_empty_previous",
+          "target_index": 4382,
+          "target_question_stem": "22 March is celebrated as Bihar Day. On 1 April, 1936, Bihar and Orissa were separated, and both came into existence as separate provinces. The Bihar Public Service Commission considered option (d) as the correct answer to this question.",
+          "target_option_count": 0
+        }
+      ],
+      "hop_context": [
+        {
+          "index": 4383,
+          "question_number": 84,
+          "topic": "00) General Studies",
+          "raw_lines": [
+            "Bihar was separated from Bengal in-",
+            "(a) 1910 (b) 1912",
+            "(c) 1921 (d) 1947",
+            "42nd B.P.S.C. (Pre) 1997-98",
+            "Ans. (b)",
+            "See the explanation of the above question."
+          ]
+        },
+        {
+          "index": 4382,
+          "question_number": 1912,
+          "topic": "00) General Studies",
+          "raw_lines": [
+            "22 March is celebrated as Bihar Day. On 1 April, 1936,",
+            "Bihar and Orissa were separated, and both came into existence",
+            "as separate provinces. The Bihar Public Service Commission",
+            "considered option (d) as the correct answer to this question."
+          ]
+        }
+      ]
+    }
+  ]
+}

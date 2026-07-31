@@ -1,0 +1,2014 @@
+{
+  "categories_summary": {
+    "genuine_heading_boundary_no_content": 26,
+    "footer_leakage_false_boundary": 84,
+    "segmentation_fragment": 10
+  },
+  "by_index": {
+    "215": {
+      "category": "genuine_heading_boundary_no_content",
+      "path": [
+        {
+          "hop": 215,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": false,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "Vikramshila University in Bihar :",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "305": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 305,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "47) General Studies",
+          "physically_previous_topic": "Jahangir",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "381": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 381,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "59) General Studies",
+          "physically_previous_topic": "William Bentinck?",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "433": {
+      "category": "segmentation_fragment",
+      "path": [
+        {
+          "hop": 433,
+          "reason": "same_heading_but_empty_previous",
+          "target_index": 432,
+          "target_question_stem": "The rebels did not have a unified programme and ideology",
+          "target_option_count": 0
+        }
+      ]
+    },
+    "511": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 511,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "The Bengalee Surendranath Banerjee Social and Religious Movement",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "523": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 523,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "78) General Studies",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "524": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 524,
+          "reason": "continue",
+          "target_index": 523
+        },
+        {
+          "hop": 523,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "78) General Studies",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "543": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 543,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "Political Organisations Established Before Congress",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "544": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 544,
+          "reason": "continue",
+          "target_index": 543
+        },
+        {
+          "hop": 543,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "Political Organisations Established Before Congress",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "545": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 545,
+          "reason": "continue",
+          "target_index": 544
+        },
+        {
+          "hop": 544,
+          "reason": "continue",
+          "target_index": 543
+        },
+        {
+          "hop": 543,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "Political Organisations Established Before Congress",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "551": {
+      "category": "genuine_heading_boundary_no_content",
+      "path": [
+        {
+          "hop": 551,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": false,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "Madras Mahajan Sabha M. Veeraraghavachariar Indian National Congress",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "552": {
+      "category": "genuine_heading_boundary_no_content",
+      "path": [
+        {
+          "hop": 552,
+          "reason": "continue",
+          "target_index": 551
+        },
+        {
+          "hop": 551,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": false,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "Madras Mahajan Sabha M. Veeraraghavachariar Indian National Congress",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "553": {
+      "category": "genuine_heading_boundary_no_content",
+      "path": [
+        {
+          "hop": 553,
+          "reason": "continue",
+          "target_index": 552
+        },
+        {
+          "hop": 552,
+          "reason": "continue",
+          "target_index": 551
+        },
+        {
+          "hop": 551,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": false,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "Madras Mahajan Sabha M. Veeraraghavachariar Indian National Congress",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "554": {
+      "category": "genuine_heading_boundary_no_content",
+      "path": [
+        {
+          "hop": 554,
+          "reason": "continue",
+          "target_index": 553
+        },
+        {
+          "hop": 553,
+          "reason": "continue",
+          "target_index": 552
+        },
+        {
+          "hop": 552,
+          "reason": "continue",
+          "target_index": 551
+        },
+        {
+          "hop": 551,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": false,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "Madras Mahajan Sabha M. Veeraraghavachariar Indian National Congress",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "593": {
+      "category": "genuine_heading_boundary_no_content",
+      "path": [
+        {
+          "hop": 593,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": false,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "89) General Studies",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "594": {
+      "category": "genuine_heading_boundary_no_content",
+      "path": [
+        {
+          "hop": 594,
+          "reason": "continue",
+          "target_index": 593
+        },
+        {
+          "hop": 593,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": false,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "89) General Studies",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "606": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 606,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "91) General Studies",
+          "physically_previous_topic": "OIN @APNAPDFS",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "621": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 621,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "93) General Studies",
+          "physically_previous_topic": "Revolutionary Activities Outside India",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "629": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 629,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "94) General Studies",
+          "physically_previous_topic": "OIN @APNAPDFS",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "630": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 630,
+          "reason": "continue",
+          "target_index": 629
+        },
+        {
+          "hop": 629,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "94) General Studies",
+          "physically_previous_topic": "OIN @APNAPDFS",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "643": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 643,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "96) General Studies",
+          "physically_previous_topic": "Partition of Bengal and Swadeshi Movement",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "644": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 644,
+          "reason": "continue",
+          "target_index": 643
+        },
+        {
+          "hop": 643,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "96) General Studies",
+          "physically_previous_topic": "Partition of Bengal and Swadeshi Movement",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "645": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 645,
+          "reason": "continue",
+          "target_index": 644
+        },
+        {
+          "hop": 644,
+          "reason": "continue",
+          "target_index": 643
+        },
+        {
+          "hop": 643,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "96) General Studies",
+          "physically_previous_topic": "Partition of Bengal and Swadeshi Movement",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "646": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 646,
+          "reason": "continue",
+          "target_index": 645
+        },
+        {
+          "hop": 645,
+          "reason": "continue",
+          "target_index": 644
+        },
+        {
+          "hop": 644,
+          "reason": "continue",
+          "target_index": 643
+        },
+        {
+          "hop": 643,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "96) General Studies",
+          "physically_previous_topic": "Partition of Bengal and Swadeshi Movement",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "653": {
+      "category": "segmentation_fragment",
+      "path": [
+        {
+          "hop": 653,
+          "reason": "same_heading_but_empty_previous",
+          "target_index": 652,
+          "target_question_stem": "Congress passed the \u2018Swaraj\u2019 resolution in the year",
+          "target_option_count": 0
+        }
+      ]
+    },
+    "685": {
+      "category": "genuine_heading_boundary_no_content",
+      "path": [
+        {
+          "hop": 685,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": false,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "00) General Studies",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "686": {
+      "category": "genuine_heading_boundary_no_content",
+      "path": [
+        {
+          "hop": 686,
+          "reason": "continue",
+          "target_index": 685
+        },
+        {
+          "hop": 685,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": false,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "00) General Studies",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "687": {
+      "category": "genuine_heading_boundary_no_content",
+      "path": [
+        {
+          "hop": 687,
+          "reason": "continue",
+          "target_index": 686
+        },
+        {
+          "hop": 686,
+          "reason": "continue",
+          "target_index": 685
+        },
+        {
+          "hop": 685,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": false,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "00) General Studies",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "688": {
+      "category": "genuine_heading_boundary_no_content",
+      "path": [
+        {
+          "hop": 688,
+          "reason": "continue",
+          "target_index": 687
+        },
+        {
+          "hop": 687,
+          "reason": "continue",
+          "target_index": 686
+        },
+        {
+          "hop": 686,
+          "reason": "continue",
+          "target_index": 685
+        },
+        {
+          "hop": 685,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": false,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "00) General Studies",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "689": {
+      "category": "genuine_heading_boundary_no_content",
+      "path": [
+        {
+          "hop": 689,
+          "reason": "continue",
+          "target_index": 688
+        },
+        {
+          "hop": 688,
+          "reason": "continue",
+          "target_index": 687
+        },
+        {
+          "hop": 687,
+          "reason": "continue",
+          "target_index": 686
+        },
+        {
+          "hop": 686,
+          "reason": "continue",
+          "target_index": 685
+        },
+        {
+          "hop": 685,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": false,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "00) General Studies",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "697": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 697,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "03) General Studies",
+          "physically_previous_topic": "OIN @APNAPDFS",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "719": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 719,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "06) General Studies",
+          "physically_previous_topic": "Trade Union And Communist Party",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "720": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 720,
+          "reason": "continue",
+          "target_index": 719
+        },
+        {
+          "hop": 719,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "06) General Studies",
+          "physically_previous_topic": "Trade Union And Communist Party",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "739": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 739,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "09) General Studies",
+          "physically_previous_topic": "Non-Cooperation Movement",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "762": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 762,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "Simon Commission (1927)",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "763": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 763,
+          "reason": "continue",
+          "target_index": 762
+        },
+        {
+          "hop": 762,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "Simon Commission (1927)",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "764": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 764,
+          "reason": "continue",
+          "target_index": 763
+        },
+        {
+          "hop": 763,
+          "reason": "continue",
+          "target_index": 762
+        },
+        {
+          "hop": 762,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "Simon Commission (1927)",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "765": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 765,
+          "reason": "continue",
+          "target_index": 764
+        },
+        {
+          "hop": 764,
+          "reason": "continue",
+          "target_index": 763
+        },
+        {
+          "hop": 763,
+          "reason": "continue",
+          "target_index": 762
+        },
+        {
+          "hop": 762,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "Simon Commission (1927)",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "775": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 775,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "14) General Studies",
+          "physically_previous_topic": "OIN @APNAPDFS",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "776": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 776,
+          "reason": "continue",
+          "target_index": 775
+        },
+        {
+          "hop": 775,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "14) General Studies",
+          "physically_previous_topic": "OIN @APNAPDFS",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "783": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 783,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "15) General Studies",
+          "physically_previous_topic": "Gandhi-Irwin Pact",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "809": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 809,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "S - Sindh Tan - Balochistan",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "817": {
+      "category": "genuine_heading_boundary_no_content",
+      "path": [
+        {
+          "hop": 817,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": false,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "Individual Satyagraha -1940",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "842": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 842,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "24) General Studies",
+          "physically_previous_topic": "Subhas Chandra Bose And Azad Hind Fauj",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "843": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 843,
+          "reason": "continue",
+          "target_index": 842
+        },
+        {
+          "hop": 842,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "24) General Studies",
+          "physically_previous_topic": "Subhas Chandra Bose And Azad Hind Fauj",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "848": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 848,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "25) General Studies",
+          "physically_previous_topic": "\u201cAzad Hind Fauj.\u201d",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "849": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 849,
+          "reason": "continue",
+          "target_index": 848
+        },
+        {
+          "hop": 848,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "25) General Studies",
+          "physically_previous_topic": "\u201cAzad Hind Fauj.\u201d",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "868": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 868,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "27) General Studies",
+          "physically_previous_topic": "OIN @APNAPDFS Cabinet Mission Plan",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "869": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 869,
+          "reason": "continue",
+          "target_index": 868
+        },
+        {
+          "hop": 868,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "27) General Studies",
+          "physically_previous_topic": "OIN @APNAPDFS Cabinet Mission Plan",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "945": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 945,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "38) General Studies",
+          "physically_previous_topic": "37) General Studies",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "970": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 970,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "\u201cGrand Old Man of India.\u201d",
+          "physically_previous_topic": "OIN @APNAPDFS",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "971": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 971,
+          "reason": "continue",
+          "target_index": 970
+        },
+        {
+          "hop": 970,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "\u201cGrand Old Man of India.\u201d",
+          "physically_previous_topic": "OIN @APNAPDFS",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "1057": {
+      "category": "genuine_heading_boundary_no_content",
+      "path": [
+        {
+          "hop": 1057,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": false,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "52) General Studies",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "1084": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 1084,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "56) General Studies",
+          "physically_previous_topic": "OIN @APNAPDFS",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "1085": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 1085,
+          "reason": "continue",
+          "target_index": 1084
+        },
+        {
+          "hop": 1084,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "56) General Studies",
+          "physically_previous_topic": "OIN @APNAPDFS",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "1154": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 1154,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "66) General Studies",
+          "physically_previous_topic": "Fundamental Duties",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "1155": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 1155,
+          "reason": "continue",
+          "target_index": 1154
+        },
+        {
+          "hop": 1154,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "66) General Studies",
+          "physically_previous_topic": "Fundamental Duties",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "1156": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 1156,
+          "reason": "continue",
+          "target_index": 1155
+        },
+        {
+          "hop": 1155,
+          "reason": "continue",
+          "target_index": 1154
+        },
+        {
+          "hop": 1154,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "66) General Studies",
+          "physically_previous_topic": "Fundamental Duties",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "1188": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 1188,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "70) General Studies",
+          "physically_previous_topic": "OIN @APNAPDFS",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "1189": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 1189,
+          "reason": "continue",
+          "target_index": 1188
+        },
+        {
+          "hop": 1188,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "70) General Studies",
+          "physically_previous_topic": "OIN @APNAPDFS",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "1231": {
+      "category": "genuine_heading_boundary_no_content",
+      "path": [
+        {
+          "hop": 1231,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": false,
+          "current_topic": "75) General Studies",
+          "physically_previous_topic": "OIN @APNAPDFS",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "1232": {
+      "category": "genuine_heading_boundary_no_content",
+      "path": [
+        {
+          "hop": 1232,
+          "reason": "continue",
+          "target_index": 1231
+        },
+        {
+          "hop": 1231,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": false,
+          "current_topic": "75) General Studies",
+          "physically_previous_topic": "OIN @APNAPDFS",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "1286": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 1286,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "Supreme Court",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "1364": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 1364,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "92) General Studies",
+          "physically_previous_topic": "Planning Commission/niti Aayog",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "1365": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 1365,
+          "reason": "continue",
+          "target_index": 1364
+        },
+        {
+          "hop": 1364,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "92) General Studies",
+          "physically_previous_topic": "Planning Commission/niti Aayog",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "1366": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 1366,
+          "reason": "continue",
+          "target_index": 1365
+        },
+        {
+          "hop": 1365,
+          "reason": "continue",
+          "target_index": 1364
+        },
+        {
+          "hop": 1364,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "92) General Studies",
+          "physically_previous_topic": "Planning Commission/niti Aayog",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "1367": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 1367,
+          "reason": "continue",
+          "target_index": 1366
+        },
+        {
+          "hop": 1366,
+          "reason": "continue",
+          "target_index": 1365
+        },
+        {
+          "hop": 1365,
+          "reason": "continue",
+          "target_index": 1364
+        },
+        {
+          "hop": 1364,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "92) General Studies",
+          "physically_previous_topic": "Planning Commission/niti Aayog",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "1368": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 1368,
+          "reason": "continue",
+          "target_index": 1367
+        },
+        {
+          "hop": 1367,
+          "reason": "continue",
+          "target_index": 1366
+        },
+        {
+          "hop": 1366,
+          "reason": "continue",
+          "target_index": 1365
+        },
+        {
+          "hop": 1365,
+          "reason": "continue",
+          "target_index": 1364
+        },
+        {
+          "hop": 1364,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "92) General Studies",
+          "physically_previous_topic": "Planning Commission/niti Aayog",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "1369": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 1369,
+          "reason": "continue",
+          "target_index": 1368
+        },
+        {
+          "hop": 1368,
+          "reason": "continue",
+          "target_index": 1367
+        },
+        {
+          "hop": 1367,
+          "reason": "continue",
+          "target_index": 1366
+        },
+        {
+          "hop": 1366,
+          "reason": "continue",
+          "target_index": 1365
+        },
+        {
+          "hop": 1365,
+          "reason": "continue",
+          "target_index": 1364
+        },
+        {
+          "hop": 1364,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "92) General Studies",
+          "physically_previous_topic": "Planning Commission/niti Aayog",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "1410": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 1410,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "98) General Studies",
+          "physically_previous_topic": "97) General Studies",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "1411": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 1411,
+          "reason": "continue",
+          "target_index": 1410
+        },
+        {
+          "hop": 1410,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "98) General Studies",
+          "physically_previous_topic": "97) General Studies",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "1421": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 1421,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "99) General Studies",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "1422": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 1422,
+          "reason": "continue",
+          "target_index": 1421
+        },
+        {
+          "hop": 1421,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "99) General Studies",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "1480": {
+      "category": "segmentation_fragment",
+      "path": [
+        {
+          "hop": 1480,
+          "reason": "same_heading_but_empty_previous",
+          "target_index": 1479,
+          "target_question_stem": "At present, Ant\u00f3nio Guterres is the Secretary-General of the United Nations.",
+          "target_option_count": 0
+        }
+      ]
+    },
+    "1481": {
+      "category": "segmentation_fragment",
+      "path": [
+        {
+          "hop": 1481,
+          "reason": "continue",
+          "target_index": 1480
+        },
+        {
+          "hop": 1480,
+          "reason": "same_heading_but_empty_previous",
+          "target_index": 1479,
+          "target_question_stem": "At present, Ant\u00f3nio Guterres is the Secretary-General of the United Nations.",
+          "target_option_count": 0
+        }
+      ]
+    },
+    "1822": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 1822,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "49) General Studies",
+          "physically_previous_topic": "48) General Studies",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "1877": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 1877,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "56) General Studies",
+          "physically_previous_topic": "OIN @APNAPDFS",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "1878": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 1878,
+          "reason": "continue",
+          "target_index": 1877
+        },
+        {
+          "hop": 1877,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "56) General Studies",
+          "physically_previous_topic": "OIN @APNAPDFS",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "2014": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 2014,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "Major Tribes of the World",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "2294": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 2294,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "10) General Studies",
+          "physically_previous_topic": "OIN @APNAPDFS",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "2298": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 2298,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "10) General Studies",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "2658": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 2658,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "54) General Studies",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "2659": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 2659,
+          "reason": "continue",
+          "target_index": 2658
+        },
+        {
+          "hop": 2658,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "54) General Studies",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "2660": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 2660,
+          "reason": "continue",
+          "target_index": 2659
+        },
+        {
+          "hop": 2659,
+          "reason": "continue",
+          "target_index": 2658
+        },
+        {
+          "hop": 2658,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "54) General Studies",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "2703": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 2703,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "62) General Studies",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "2704": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 2704,
+          "reason": "continue",
+          "target_index": 2703
+        },
+        {
+          "hop": 2703,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "62) General Studies",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "2760": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 2760,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "69) General Studies",
+          "physically_previous_topic": "Nuclear Physics",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "2799": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 2799,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "73) General Studies",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "3009": {
+      "category": "genuine_heading_boundary_no_content",
+      "path": [
+        {
+          "hop": 3009,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": false,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "98) General Studies D. Organic Acid",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "3010": {
+      "category": "genuine_heading_boundary_no_content",
+      "path": [
+        {
+          "hop": 3010,
+          "reason": "continue",
+          "target_index": 3009
+        },
+        {
+          "hop": 3009,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": false,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "98) General Studies D. Organic Acid",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "3200": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 3200,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "22) General Studies",
+          "physically_previous_topic": "Endocrine System",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "3201": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 3201,
+          "reason": "continue",
+          "target_index": 3200
+        },
+        {
+          "hop": 3200,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "22) General Studies",
+          "physically_previous_topic": "Endocrine System",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "3268": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 3268,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "Plant Economic importantce",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "3318": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 3318,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "Miscellaneous",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "4322": {
+      "category": "genuine_heading_boundary_no_content",
+      "path": [
+        {
+          "hop": 4322,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": false,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "93) General Studies",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "4323": {
+      "category": "genuine_heading_boundary_no_content",
+      "path": [
+        {
+          "hop": 4323,
+          "reason": "continue",
+          "target_index": 4322
+        },
+        {
+          "hop": 4322,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": false,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "93) General Studies",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "4374": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 4374,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "00) General Studies",
+          "physically_previous_topic": "OIN @APNAPDFS",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "4375": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 4375,
+          "reason": "continue",
+          "target_index": 4374
+        },
+        {
+          "hop": 4374,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "00) General Studies",
+          "physically_previous_topic": "OIN @APNAPDFS",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "4383": {
+      "category": "segmentation_fragment",
+      "path": [
+        {
+          "hop": 4383,
+          "reason": "same_heading_but_empty_previous",
+          "target_index": 4382,
+          "target_question_stem": "22 March is celebrated as Bihar Day. On 1 April, 1936, Bihar and Orissa were separated, and both came into existence as separate provinces. The Bihar Public Service Commission considered option (d) as the correct answer to this question.",
+          "target_option_count": 0
+        }
+      ]
+    },
+    "4384": {
+      "category": "segmentation_fragment",
+      "path": [
+        {
+          "hop": 4384,
+          "reason": "continue",
+          "target_index": 4383
+        },
+        {
+          "hop": 4383,
+          "reason": "same_heading_but_empty_previous",
+          "target_index": 4382,
+          "target_question_stem": "22 March is celebrated as Bihar Day. On 1 April, 1936, Bihar and Orissa were separated, and both came into existence as separate provinces. The Bihar Public Service Commission considered option (d) as the correct answer to this question.",
+          "target_option_count": 0
+        }
+      ]
+    },
+    "4385": {
+      "category": "segmentation_fragment",
+      "path": [
+        {
+          "hop": 4385,
+          "reason": "continue",
+          "target_index": 4384
+        },
+        {
+          "hop": 4384,
+          "reason": "continue",
+          "target_index": 4383
+        },
+        {
+          "hop": 4383,
+          "reason": "same_heading_but_empty_previous",
+          "target_index": 4382,
+          "target_question_stem": "22 March is celebrated as Bihar Day. On 1 April, 1936, Bihar and Orissa were separated, and both came into existence as separate provinces. The Bihar Public Service Commission considered option (d) as the correct answer to this question.",
+          "target_option_count": 0
+        }
+      ]
+    },
+    "4386": {
+      "category": "segmentation_fragment",
+      "path": [
+        {
+          "hop": 4386,
+          "reason": "continue",
+          "target_index": 4385
+        },
+        {
+          "hop": 4385,
+          "reason": "continue",
+          "target_index": 4384
+        },
+        {
+          "hop": 4384,
+          "reason": "continue",
+          "target_index": 4383
+        },
+        {
+          "hop": 4383,
+          "reason": "same_heading_but_empty_previous",
+          "target_index": 4382,
+          "target_question_stem": "22 March is celebrated as Bihar Day. On 1 April, 1936, Bihar and Orissa were separated, and both came into existence as separate provinces. The Bihar Public Service Commission considered option (d) as the correct answer to this question.",
+          "target_option_count": 0
+        }
+      ]
+    },
+    "4387": {
+      "category": "segmentation_fragment",
+      "path": [
+        {
+          "hop": 4387,
+          "reason": "continue",
+          "target_index": 4386
+        },
+        {
+          "hop": 4386,
+          "reason": "continue",
+          "target_index": 4385
+        },
+        {
+          "hop": 4385,
+          "reason": "continue",
+          "target_index": 4384
+        },
+        {
+          "hop": 4384,
+          "reason": "continue",
+          "target_index": 4383
+        },
+        {
+          "hop": 4383,
+          "reason": "same_heading_but_empty_previous",
+          "target_index": 4382,
+          "target_question_stem": "22 March is celebrated as Bihar Day. On 1 April, 1936, Bihar and Orissa were separated, and both came into existence as separate provinces. The Bihar Public Service Commission considered option (d) as the correct answer to this question.",
+          "target_option_count": 0
+        }
+      ]
+    },
+    "4388": {
+      "category": "genuine_heading_boundary_no_content",
+      "path": [
+        {
+          "hop": 4388,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": false,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "00) General Studies",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "4389": {
+      "category": "genuine_heading_boundary_no_content",
+      "path": [
+        {
+          "hop": 4389,
+          "reason": "continue",
+          "target_index": 4388
+        },
+        {
+          "hop": 4388,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": false,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "00) General Studies",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "4390": {
+      "category": "genuine_heading_boundary_no_content",
+      "path": [
+        {
+          "hop": 4390,
+          "reason": "continue",
+          "target_index": 4389
+        },
+        {
+          "hop": 4389,
+          "reason": "continue",
+          "target_index": 4388
+        },
+        {
+          "hop": 4388,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": false,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "00) General Studies",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "4393": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 4393,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "02) General Studies",
+          "physically_previous_topic": "OIN @APNAPDFS",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "4410": {
+      "category": "segmentation_fragment",
+      "path": [
+        {
+          "hop": 4410,
+          "reason": "same_heading_but_empty_previous",
+          "target_index": 4409,
+          "target_question_stem": "This session was presided over by Sarala Devi.",
+          "target_option_count": 0
+        }
+      ]
+    },
+    "4424": {
+      "category": "genuine_heading_boundary_no_content",
+      "path": [
+        {
+          "hop": 4424,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": false,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "Association.\u201d",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "4425": {
+      "category": "genuine_heading_boundary_no_content",
+      "path": [
+        {
+          "hop": 4425,
+          "reason": "continue",
+          "target_index": 4424
+        },
+        {
+          "hop": 4424,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": false,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "Association.\u201d",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "4510": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 4510,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "18) General Studies",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "4511": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 4511,
+          "reason": "continue",
+          "target_index": 4510
+        },
+        {
+          "hop": 4510,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "18) General Studies",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "4512": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 4512,
+          "reason": "continue",
+          "target_index": 4511
+        },
+        {
+          "hop": 4511,
+          "reason": "continue",
+          "target_index": 4510
+        },
+        {
+          "hop": 4510,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "18) General Studies",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "4521": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 4521,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "20) General Studies",
+          "physically_previous_topic": "Geographical Scenario",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "4703": {
+      "category": "genuine_heading_boundary_no_content",
+      "path": [
+        {
+          "hop": 4703,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": false,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "46) General Studies",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "4715": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 4715,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "48) General Studies",
+          "physically_previous_topic": "Population and Urbanization",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "4716": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 4716,
+          "reason": "continue",
+          "target_index": 4715
+        },
+        {
+          "hop": 4715,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "48) General Studies",
+          "physically_previous_topic": "Population and Urbanization",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "4768": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 4768,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "55) General Studies",
+          "physically_previous_topic": "OIN @APNAPDFS Wildlife and Bird Sanctuaries",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "4825": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 4825,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "62) General Studies",
+          "physically_previous_topic": "Transportation System",
+          "topic_noise_detected": true
+        }
+      ]
+    },
+    "4849": {
+      "category": "footer_leakage_false_boundary",
+      "path": [
+        {
+          "hop": 4849,
+          "reason": "heading_boundary",
+          "physically_previous_has_real_content": true,
+          "current_topic": "OIN @APNAPDFS",
+          "physically_previous_topic": "Books and Authors",
+          "topic_noise_detected": true
+        }
+      ]
+    }
+  }
+}

@@ -1,14 +1,7 @@
-from dataclasses import dataclass, field
-
-from models.parser_context import ParserContext
-from models.topic_block import TopicBlock
-
+from dataclasses import dataclass
 
 @dataclass
-class ChapterBlock:
-
-    context: ParserContext
-
-    title: str = ""
-
-    topics: list[TopicBlock] = field(default_factory=list)
+class Chapter:
+    id: int = 0
+    subject: str = ""
+    name: str = ""

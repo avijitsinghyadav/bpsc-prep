@@ -25,6 +25,22 @@ class HomePage extends ConsumerWidget {
           child: Text(error.toString()),
         ),
         data: (subjects) {
+          debugPrint("================================");
+          debugPrint("SUBJECT COUNT = ${subjects.length}");
+          debugPrint("================================");
+
+          if (subjects.isEmpty) {
+            return const Center(
+              child: Text(
+                "No subjects found",
+                style: TextStyle(
+                  fontSize: 22,
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
+            );
+          }
+
           return Padding(
             padding: const EdgeInsets.all(16),
             child: GridView.builder(
@@ -51,7 +67,7 @@ class HomePage extends ConsumerWidget {
               },
             ),
           );
-        },
+},
       ),
     );
   }

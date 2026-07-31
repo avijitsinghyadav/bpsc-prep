@@ -1,61 +1,55 @@
 import 'package:bpsc_prep/features/quiz/domain/models/question.dart';
 
 const List<Question> dummyQuestions = [
-
   Question(
     id: 1,
     subjectId: 1,
     chapterId: 1,
     question: 'Who founded the Maurya Empire?',
-    options: [
-      'Ashoka',
-      'Chandragupta Maurya',
-      'Bindusara',
-      'Harsha',
-    ],
-    correctAnswerIndex: 1,
+    optionA: 'Ashoka',
+    optionB: 'Chandragupta Maurya',
+    optionC: 'Bindusara',
+    optionD: 'Harsha',
+    correctAnswer: 'B',
     explanation:
         'Chandragupta Maurya founded the Maurya Empire around 322 BCE.',
     imagePath: null,
-    examYear: 2023,
-    examName: 'BPSC 69th PT',
+    year: 2023,
+    exam: 'BPSC 69th PT',
+    isPreviousYear: true,
   ),
-
   Question(
     id: 2,
     subjectId: 1,
     chapterId: 1,
     question: 'Who was the teacher of Chandragupta Maurya?',
-    options: [
-      'Aryabhata',
-      'Chanakya',
-      'Kalidasa',
-      'Patanjali',
-    ],
-    correctAnswerIndex: 1,
+    optionA: 'Aryabhata',
+    optionB: 'Chanakya',
+    optionC: 'Kalidasa',
+    optionD: 'Patanjali',
+    correctAnswer: 'B',
     explanation:
         'Chanakya (Kautilya) mentored Chandragupta Maurya and helped establish the Mauryan Empire.',
     imagePath: null,
-    examYear: null,
-    examName: null,
+    year: null,
+    exam: null,
+    isPreviousYear: false,
   ),
-
   Question(
     id: 3,
     subjectId: 1,
     chapterId: 1,
     question: 'Which dynasty ruled before the Mauryas?',
-    options: [
-      'Nanda Dynasty',
-      'Gupta Dynasty',
-      'Kushan Dynasty',
-      'Satavahana Dynasty',
-    ],
-    correctAnswerIndex: 0,
+    optionA: 'Nanda Dynasty',
+    optionB: 'Gupta Dynasty',
+    optionC: 'Kushan Dynasty',
+    optionD: 'Satavahana Dynasty',
+    correctAnswer: 'A',
     explanation:
         'The Nanda Dynasty ruled Magadha immediately before the Mauryan Empire.',
     imagePath: null,
-    examYear: 2021,
-    examName: 'BPSC 67th PT',
+    year: 2021,
+    exam: 'BPSC 67th PT',
+    isPreviousYear: true,
   ),
 ];
