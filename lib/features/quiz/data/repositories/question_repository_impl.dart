@@ -1,12 +1,19 @@
 import '../../domain/models/question.dart';
 import '../../domain/repositories/question_repository.dart';
-import '../dummy/dummy_questions.dart';
+import '../datasources/question_local_datasource.dart';
 
 class QuestionRepositoryImpl implements QuestionRepository {
+  final QuestionLocalDataSource _dataSource;
+
+  QuestionRepositoryImpl(this._dataSource);
+
   @override
-  List<Question> getQuestionsByChapter(int chapterId) {
-    return dummyQuestions
-        .where((question) => question.chapterId == chapterId)
-        .toList();
+  Future<List<Question>> getQuestionsByChapter(int chapterId) {
+    return _dataSource.getQuestionsByChapter(chapterId);
+  }
+
+  @override
+  Future<List<Question>> getQuestionsByTopic(int chapterId, String topic) {
+    return _dataSource.getQuestionsByTopic(chapterId, topic);
   }
 }

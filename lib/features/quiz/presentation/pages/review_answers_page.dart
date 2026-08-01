@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:bpsc_prep/features/quiz/domain/models/question.dart';
+import 'package:bpsc_prep/features/quiz/presentation/widgets/explanation_card.dart';
 
 class ReviewAnswersPage extends StatelessWidget {
   final List<Question> questions;
@@ -135,16 +136,9 @@ class ReviewAnswersPage extends StatelessWidget {
 
                   const Divider(height: 32),
 
-                  const Text(
-                    "Explanation",
-                    style: TextStyle(
-                      fontWeight: FontWeight.bold,
-                    ),
+                  ExplanationCard(
+                    explanation: question.explanation,
                   ),
-
-                  const SizedBox(height: 8),
-
-                  Text(question.explanation),
                 ],
               ),
             ),

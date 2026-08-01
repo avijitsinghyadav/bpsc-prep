@@ -5,6 +5,7 @@ import '../../features/quiz/presentation/pages/chapter_list_page.dart';
 import '../../features/quiz/presentation/pages/quiz_page.dart';
 import '../../features/quiz/presentation/pages/study_mode_page.dart';
 import '../../features/quiz/presentation/pages/subject_details_page.dart';
+import '../../features/quiz/presentation/pages/topic_list_page.dart';
 import '../../features/quiz/domain/models/chapter.dart';
 import '../../features/quiz/domain/models/study_mode.dart';
 import '../../features/splash/presentation/splash_page.dart';
@@ -46,12 +47,24 @@ final GoRouter appRouter = GoRouter(
     ),
 
     GoRoute(
-      path: '/study-mode',
+      path: '/topics',
       builder: (context, state) {
         final chapter = state.extra as Chapter;
 
-        return StudyModePage(
+        return TopicListPage(
           chapter: chapter,
+        );
+      },
+    ),
+
+    GoRoute(
+      path: '/study-mode',
+      builder: (context, state) {
+        final data = state.extra as Map<String, dynamic>;
+
+        return StudyModePage(
+          chapter: data['chapter'] as Chapter,
+          topic: data['topic'] as String?,
         );
       },
     ),
@@ -64,6 +77,7 @@ final GoRouter appRouter = GoRouter(
         return QuizPage(
           chapter: data['chapter'] as Chapter,
           mode: data['mode'] as StudyMode,
+          topic: data['topic'] as String?,
         );
       },
     ),

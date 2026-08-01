@@ -27,10 +27,11 @@ class QuestionHeader extends StatelessWidget {
 
         Text(
           question,
+          softWrap: true,
           style: const TextStyle(
-            fontSize: 34,
+            fontSize: 20,
             fontWeight: FontWeight.bold,
-            height: 1.3,
+            height: 1.35,
           ),
         ),
       ],

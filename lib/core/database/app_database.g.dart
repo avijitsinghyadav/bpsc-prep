@@ -780,9 +780,9 @@ class $QuestionsTable extends Questions
   late final GeneratedColumn<String> optionC = GeneratedColumn<String>(
     'option_c',
     aliasedName,
-    false,
+    true,
     type: DriftSqlType.string,
-    requiredDuringInsert: true,
+    requiredDuringInsert: false,
   );
   static const VerificationMeta _optionDMeta = const VerificationMeta(
     'optionD',
@@ -791,9 +791,20 @@ class $QuestionsTable extends Questions
   late final GeneratedColumn<String> optionD = GeneratedColumn<String>(
     'option_d',
     aliasedName,
-    false,
+    true,
     type: DriftSqlType.string,
-    requiredDuringInsert: true,
+    requiredDuringInsert: false,
+  );
+  static const VerificationMeta _optionEMeta = const VerificationMeta(
+    'optionE',
+  );
+  @override
+  late final GeneratedColumn<String> optionE = GeneratedColumn<String>(
+    'option_e',
+    aliasedName,
+    true,
+    type: DriftSqlType.string,
+    requiredDuringInsert: false,
   );
   static const VerificationMeta _correctAnswerMeta = const VerificationMeta(
     'correctAnswer',
@@ -885,6 +896,16 @@ class $QuestionsTable extends Questions
     type: DriftSqlType.string,
     requiredDuringInsert: false,
   );
+  static const VerificationMeta _topicMeta = const VerificationMeta('topic');
+  @override
+  late final GeneratedColumn<String> topic = GeneratedColumn<String>(
+    'topic',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: false,
+    defaultValue: const Constant(''),
+  );
   @override
   List<GeneratedColumn> get $columns => [
     id,
@@ -895,6 +916,7 @@ class $QuestionsTable extends Questions
     optionB,
     optionC,
     optionD,
+    optionE,
     correctAnswer,
     explanation,
     difficulty,
@@ -903,6 +925,7 @@ class $QuestionsTable extends Questions
     language,
     isPreviousYear,
     imagePath,
+    topic,
   ];
   @override
   String get aliasedName => _alias ?? actualTableName;
@@ -964,16 +987,18 @@ class $QuestionsTable extends Questions
         _optionCMeta,
         optionC.isAcceptableOrUnknown(data['option_c']!, _optionCMeta),
       );
-    } else if (isInserting) {
-      context.missing(_optionCMeta);
     }
     if (data.containsKey('option_d')) {
       context.handle(
         _optionDMeta,
         optionD.isAcceptableOrUnknown(data['option_d']!, _optionDMeta),
       );
-    } else if (isInserting) {
-      context.missing(_optionDMeta);
+    }
+    if (data.containsKey('option_e')) {
+      context.handle(
+        _optionEMeta,
+        optionE.isAcceptableOrUnknown(data['option_e']!, _optionEMeta),
+      );
     }
     if (data.containsKey('correct_answer')) {
       context.handle(
@@ -1034,6 +1059,12 @@ class $QuestionsTable extends Questions
         imagePath.isAcceptableOrUnknown(data['image_path']!, _imagePathMeta),
       );
     }
+    if (data.containsKey('topic')) {
+      context.handle(
+        _topicMeta,
+        topic.isAcceptableOrUnknown(data['topic']!, _topicMeta),
+      );
+    }
     return context;
   }
 
@@ -1070,11 +1101,15 @@ class $QuestionsTable extends Questions
       optionC: attachedDatabase.typeMapping.read(
         DriftSqlType.string,
         data['${effectivePrefix}option_c'],
-      )!,
+      ),
       optionD: attachedDatabase.typeMapping.read(
         DriftSqlType.string,
         data['${effectivePrefix}option_d'],
-      )!,
+      ),
+      optionE: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}option_e'],
+      ),
       correctAnswer: attachedDatabase.typeMapping.read(
         DriftSqlType.string,
         data['${effectivePrefix}correct_answer'],
@@ -1107,6 +1142,10 @@ class $QuestionsTable extends Questions
         DriftSqlType.string,
         data['${effectivePrefix}image_path'],
       ),
+      topic: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}topic'],
+      )!,
     );
   }
 
@@ -1123,8 +1162,9 @@ class Question extends DataClass implements Insertable<Question> {
   final String question;
   final String optionA;
   final String optionB;
-  final String optionC;
-  final String optionD;
+  final String? optionC;
+  final String? optionD;
+  final String? optionE;
   final String correctAnswer;
   final String? explanation;
   final String difficulty;
@@ -1133,6 +1173,7 @@ class Question extends DataClass implements Insertable<Question> {
   final String language;
   final bool isPreviousYear;
   final String? imagePath;
+  final String topic;
   const Question({
     required this.id,
     required this.subjectId,
@@ -1140,8 +1181,9 @@ class Question extends DataClass implements Insertable<Question> {
     required this.question,
     required this.optionA,
     required this.optionB,
-    required this.optionC,
-    required this.optionD,
+    this.optionC,
+    this.optionD,
+    this.optionE,
     required this.correctAnswer,
     this.explanation,
     required this.difficulty,
@@ -1150,6 +1192,7 @@ class Question extends DataClass implements Insertable<Question> {
     required this.language,
     required this.isPreviousYear,
     this.imagePath,
+    required this.topic,
   });
   @override
   Map<String, Expression> toColumns(bool nullToAbsent) {
@@ -1160,8 +1203,15 @@ class Question extends DataClass implements Insertable<Question> {
     map['question'] = Variable<String>(question);
     map['option_a'] = Variable<String>(optionA);
     map['option_b'] = Variable<String>(optionB);
-    map['option_c'] = Variable<String>(optionC);
-    map['option_d'] = Variable<String>(optionD);
+    if (!nullToAbsent || optionC != null) {
+      map['option_c'] = Variable<String>(optionC);
+    }
+    if (!nullToAbsent || optionD != null) {
+      map['option_d'] = Variable<String>(optionD);
+    }
+    if (!nullToAbsent || optionE != null) {
+      map['option_e'] = Variable<String>(optionE);
+    }
     map['correct_answer'] = Variable<String>(correctAnswer);
     if (!nullToAbsent || explanation != null) {
       map['explanation'] = Variable<String>(explanation);
@@ -1178,6 +1228,7 @@ class Question extends DataClass implements Insertable<Question> {
     if (!nullToAbsent || imagePath != null) {
       map['image_path'] = Variable<String>(imagePath);
     }
+    map['topic'] = Variable<String>(topic);
     return map;
   }
 
@@ -1189,8 +1240,15 @@ class Question extends DataClass implements Insertable<Question> {
       question: Value(question),
       optionA: Value(optionA),
       optionB: Value(optionB),
-      optionC: Value(optionC),
-      optionD: Value(optionD),
+      optionC: optionC == null && nullToAbsent
+          ? const Value.absent()
+          : Value(optionC),
+      optionD: optionD == null && nullToAbsent
+          ? const Value.absent()
+          : Value(optionD),
+      optionE: optionE == null && nullToAbsent
+          ? const Value.absent()
+          : Value(optionE),
       correctAnswer: Value(correctAnswer),
       explanation: explanation == null && nullToAbsent
           ? const Value.absent()
@@ -1203,6 +1261,7 @@ class Question extends DataClass implements Insertable<Question> {
       imagePath: imagePath == null && nullToAbsent
           ? const Value.absent()
           : Value(imagePath),
+      topic: Value(topic),
     );
   }
 
@@ -1218,8 +1277,9 @@ class Question extends DataClass implements Insertable<Question> {
       question: serializer.fromJson<String>(json['question']),
       optionA: serializer.fromJson<String>(json['optionA']),
       optionB: serializer.fromJson<String>(json['optionB']),
-      optionC: serializer.fromJson<String>(json['optionC']),
-      optionD: serializer.fromJson<String>(json['optionD']),
+      optionC: serializer.fromJson<String?>(json['optionC']),
+      optionD: serializer.fromJson<String?>(json['optionD']),
+      optionE: serializer.fromJson<String?>(json['optionE']),
       correctAnswer: serializer.fromJson<String>(json['correctAnswer']),
       explanation: serializer.fromJson<String?>(json['explanation']),
       difficulty: serializer.fromJson<String>(json['difficulty']),
@@ -1228,6 +1288,7 @@ class Question extends DataClass implements Insertable<Question> {
       language: serializer.fromJson<String>(json['language']),
       isPreviousYear: serializer.fromJson<bool>(json['isPreviousYear']),
       imagePath: serializer.fromJson<String?>(json['imagePath']),
+      topic: serializer.fromJson<String>(json['topic']),
     );
   }
   @override
@@ -1240,8 +1301,9 @@ class Question extends DataClass implements Insertable<Question> {
       'question': serializer.toJson<String>(question),
       'optionA': serializer.toJson<String>(optionA),
       'optionB': serializer.toJson<String>(optionB),
-      'optionC': serializer.toJson<String>(optionC),
-      'optionD': serializer.toJson<String>(optionD),
+      'optionC': serializer.toJson<String?>(optionC),
+      'optionD': serializer.toJson<String?>(optionD),
+      'optionE': serializer.toJson<String?>(optionE),
       'correctAnswer': serializer.toJson<String>(correctAnswer),
       'explanation': serializer.toJson<String?>(explanation),
       'difficulty': serializer.toJson<String>(difficulty),
@@ -1250,6 +1312,7 @@ class Question extends DataClass implements Insertable<Question> {
       'language': serializer.toJson<String>(language),
       'isPreviousYear': serializer.toJson<bool>(isPreviousYear),
       'imagePath': serializer.toJson<String?>(imagePath),
+      'topic': serializer.toJson<String>(topic),
     };
   }
 
@@ -1260,8 +1323,9 @@ class Question extends DataClass implements Insertable<Question> {
     String? question,
     String? optionA,
     String? optionB,
-    String? optionC,
-    String? optionD,
+    Value<String?> optionC = const Value.absent(),
+    Value<String?> optionD = const Value.absent(),
+    Value<String?> optionE = const Value.absent(),
     String? correctAnswer,
     Value<String?> explanation = const Value.absent(),
     String? difficulty,
@@ -1270,6 +1334,7 @@ class Question extends DataClass implements Insertable<Question> {
     String? language,
     bool? isPreviousYear,
     Value<String?> imagePath = const Value.absent(),
+    String? topic,
   }) => Question(
     id: id ?? this.id,
     subjectId: subjectId ?? this.subjectId,
@@ -1277,8 +1342,9 @@ class Question extends DataClass implements Insertable<Question> {
     question: question ?? this.question,
     optionA: optionA ?? this.optionA,
     optionB: optionB ?? this.optionB,
-    optionC: optionC ?? this.optionC,
-    optionD: optionD ?? this.optionD,
+    optionC: optionC.present ? optionC.value : this.optionC,
+    optionD: optionD.present ? optionD.value : this.optionD,
+    optionE: optionE.present ? optionE.value : this.optionE,
     correctAnswer: correctAnswer ?? this.correctAnswer,
     explanation: explanation.present ? explanation.value : this.explanation,
     difficulty: difficulty ?? this.difficulty,
@@ -1287,6 +1353,7 @@ class Question extends DataClass implements Insertable<Question> {
     language: language ?? this.language,
     isPreviousYear: isPreviousYear ?? this.isPreviousYear,
     imagePath: imagePath.present ? imagePath.value : this.imagePath,
+    topic: topic ?? this.topic,
   );
   Question copyWithCompanion(QuestionsCompanion data) {
     return Question(
@@ -1298,6 +1365,7 @@ class Question extends DataClass implements Insertable<Question> {
       optionB: data.optionB.present ? data.optionB.value : this.optionB,
       optionC: data.optionC.present ? data.optionC.value : this.optionC,
       optionD: data.optionD.present ? data.optionD.value : this.optionD,
+      optionE: data.optionE.present ? data.optionE.value : this.optionE,
       correctAnswer: data.correctAnswer.present
           ? data.correctAnswer.value
           : this.correctAnswer,
@@ -1314,6 +1382,7 @@ class Question extends DataClass implements Insertable<Question> {
           ? data.isPreviousYear.value
           : this.isPreviousYear,
       imagePath: data.imagePath.present ? data.imagePath.value : this.imagePath,
+      topic: data.topic.present ? data.topic.value : this.topic,
     );
   }
 
@@ -1328,6 +1397,7 @@ class Question extends DataClass implements Insertable<Question> {
           ..write('optionB: $optionB, ')
           ..write('optionC: $optionC, ')
           ..write('optionD: $optionD, ')
+          ..write('optionE: $optionE, ')
           ..write('correctAnswer: $correctAnswer, ')
           ..write('explanation: $explanation, ')
           ..write('difficulty: $difficulty, ')
@@ -1335,7 +1405,8 @@ class Question extends DataClass implements Insertable<Question> {
           ..write('exam: $exam, ')
           ..write('language: $language, ')
           ..write('isPreviousYear: $isPreviousYear, ')
-          ..write('imagePath: $imagePath')
+          ..write('imagePath: $imagePath, ')
+          ..write('topic: $topic')
           ..write(')'))
         .toString();
   }
@@ -1350,6 +1421,7 @@ class Question extends DataClass implements Insertable<Question> {
     optionB,
     optionC,
     optionD,
+    optionE,
     correctAnswer,
     explanation,
     difficulty,
@@ -1358,6 +1430,7 @@ class Question extends DataClass implements Insertable<Question> {
     language,
     isPreviousYear,
     imagePath,
+    topic,
   );
   @override
   bool operator ==(Object other) =>
@@ -1371,6 +1444,7 @@ class Question extends DataClass implements Insertable<Question> {
           other.optionB == this.optionB &&
           other.optionC == this.optionC &&
           other.optionD == this.optionD &&
+          other.optionE == this.optionE &&
           other.correctAnswer == this.correctAnswer &&
           other.explanation == this.explanation &&
           other.difficulty == this.difficulty &&
@@ -1378,7 +1452,8 @@ class Question extends DataClass implements Insertable<Question> {
           other.exam == this.exam &&
           other.language == this.language &&
           other.isPreviousYear == this.isPreviousYear &&
-          other.imagePath == this.imagePath);
+          other.imagePath == this.imagePath &&
+          other.topic == this.topic);
 }
 
 class QuestionsCompanion extends UpdateCompanion<Question> {
@@ -1388,8 +1463,9 @@ class QuestionsCompanion extends UpdateCompanion<Question> {
   final Value<String> question;
   final Value<String> optionA;
   final Value<String> optionB;
-  final Value<String> optionC;
-  final Value<String> optionD;
+  final Value<String?> optionC;
+  final Value<String?> optionD;
+  final Value<String?> optionE;
   final Value<String> correctAnswer;
   final Value<String?> explanation;
   final Value<String> difficulty;
@@ -1398,6 +1474,7 @@ class QuestionsCompanion extends UpdateCompanion<Question> {
   final Value<String> language;
   final Value<bool> isPreviousYear;
   final Value<String?> imagePath;
+  final Value<String> topic;
   const QuestionsCompanion({
     this.id = const Value.absent(),
     this.subjectId = const Value.absent(),
@@ -1407,6 +1484,7 @@ class QuestionsCompanion extends UpdateCompanion<Question> {
     this.optionB = const Value.absent(),
     this.optionC = const Value.absent(),
     this.optionD = const Value.absent(),
+    this.optionE = const Value.absent(),
     this.correctAnswer = const Value.absent(),
     this.explanation = const Value.absent(),
     this.difficulty = const Value.absent(),
@@ -1415,6 +1493,7 @@ class QuestionsCompanion extends UpdateCompanion<Question> {
     this.language = const Value.absent(),
     this.isPreviousYear = const Value.absent(),
     this.imagePath = const Value.absent(),
+    this.topic = const Value.absent(),
   });
   QuestionsCompanion.insert({
     this.id = const Value.absent(),
@@ -1423,8 +1502,9 @@ class QuestionsCompanion extends UpdateCompanion<Question> {
     required String question,
     required String optionA,
     required String optionB,
-    required String optionC,
-    required String optionD,
+    this.optionC = const Value.absent(),
+    this.optionD = const Value.absent(),
+    this.optionE = const Value.absent(),
     required String correctAnswer,
     this.explanation = const Value.absent(),
     this.difficulty = const Value.absent(),
@@ -1433,13 +1513,12 @@ class QuestionsCompanion extends UpdateCompanion<Question> {
     this.language = const Value.absent(),
     this.isPreviousYear = const Value.absent(),
     this.imagePath = const Value.absent(),
+    this.topic = const Value.absent(),
   }) : subjectId = Value(subjectId),
        chapterId = Value(chapterId),
        question = Value(question),
        optionA = Value(optionA),
        optionB = Value(optionB),
-       optionC = Value(optionC),
-       optionD = Value(optionD),
        correctAnswer = Value(correctAnswer);
   static Insertable<Question> custom({
     Expression<int>? id,
@@ -1450,6 +1529,7 @@ class QuestionsCompanion extends UpdateCompanion<Question> {
     Expression<String>? optionB,
     Expression<String>? optionC,
     Expression<String>? optionD,
+    Expression<String>? optionE,
     Expression<String>? correctAnswer,
     Expression<String>? explanation,
     Expression<String>? difficulty,
@@ -1458,6 +1538,7 @@ class QuestionsCompanion extends UpdateCompanion<Question> {
     Expression<String>? language,
     Expression<bool>? isPreviousYear,
     Expression<String>? imagePath,
+    Expression<String>? topic,
   }) {
     return RawValuesInsertable({
       if (id != null) 'id': id,
@@ -1468,6 +1549,7 @@ class QuestionsCompanion extends UpdateCompanion<Question> {
       if (optionB != null) 'option_b': optionB,
       if (optionC != null) 'option_c': optionC,
       if (optionD != null) 'option_d': optionD,
+      if (optionE != null) 'option_e': optionE,
       if (correctAnswer != null) 'correct_answer': correctAnswer,
       if (explanation != null) 'explanation': explanation,
       if (difficulty != null) 'difficulty': difficulty,
@@ -1476,6 +1558,7 @@ class QuestionsCompanion extends UpdateCompanion<Question> {
       if (language != null) 'language': language,
       if (isPreviousYear != null) 'is_previous_year': isPreviousYear,
       if (imagePath != null) 'image_path': imagePath,
+      if (topic != null) 'topic': topic,
     });
   }
 
@@ -1486,8 +1569,9 @@ class QuestionsCompanion extends UpdateCompanion<Question> {
     Value<String>? question,
     Value<String>? optionA,
     Value<String>? optionB,
-    Value<String>? optionC,
-    Value<String>? optionD,
+    Value<String?>? optionC,
+    Value<String?>? optionD,
+    Value<String?>? optionE,
     Value<String>? correctAnswer,
     Value<String?>? explanation,
     Value<String>? difficulty,
@@ -1496,6 +1580,7 @@ class QuestionsCompanion extends UpdateCompanion<Question> {
     Value<String>? language,
     Value<bool>? isPreviousYear,
     Value<String?>? imagePath,
+    Value<String>? topic,
   }) {
     return QuestionsCompanion(
       id: id ?? this.id,
@@ -1506,6 +1591,7 @@ class QuestionsCompanion extends UpdateCompanion<Question> {
       optionB: optionB ?? this.optionB,
       optionC: optionC ?? this.optionC,
       optionD: optionD ?? this.optionD,
+      optionE: optionE ?? this.optionE,
       correctAnswer: correctAnswer ?? this.correctAnswer,
       explanation: explanation ?? this.explanation,
       difficulty: difficulty ?? this.difficulty,
@@ -1514,6 +1600,7 @@ class QuestionsCompanion extends UpdateCompanion<Question> {
       language: language ?? this.language,
       isPreviousYear: isPreviousYear ?? this.isPreviousYear,
       imagePath: imagePath ?? this.imagePath,
+      topic: topic ?? this.topic,
     );
   }
 
@@ -1544,6 +1631,9 @@ class QuestionsCompanion extends UpdateCompanion<Question> {
     if (optionD.present) {
       map['option_d'] = Variable<String>(optionD.value);
     }
+    if (optionE.present) {
+      map['option_e'] = Variable<String>(optionE.value);
+    }
     if (correctAnswer.present) {
       map['correct_answer'] = Variable<String>(correctAnswer.value);
     }
@@ -1568,6 +1658,9 @@ class QuestionsCompanion extends UpdateCompanion<Question> {
     if (imagePath.present) {
       map['image_path'] = Variable<String>(imagePath.value);
     }
+    if (topic.present) {
+      map['topic'] = Variable<String>(topic.value);
+    }
     return map;
   }
 
@@ -1582,6 +1675,7 @@ class QuestionsCompanion extends UpdateCompanion<Question> {
           ..write('optionB: $optionB, ')
           ..write('optionC: $optionC, ')
           ..write('optionD: $optionD, ')
+          ..write('optionE: $optionE, ')
           ..write('correctAnswer: $correctAnswer, ')
           ..write('explanation: $explanation, ')
           ..write('difficulty: $difficulty, ')
@@ -1589,7 +1683,8 @@ class QuestionsCompanion extends UpdateCompanion<Question> {
           ..write('exam: $exam, ')
           ..write('language: $language, ')
           ..write('isPreviousYear: $isPreviousYear, ')
-          ..write('imagePath: $imagePath')
+          ..write('imagePath: $imagePath, ')
+          ..write('topic: $topic')
           ..write(')'))
         .toString();
   }
@@ -3539,8 +3634,9 @@ typedef $$QuestionsTableCreateCompanionBuilder =
       required String question,
       required String optionA,
       required String optionB,
-      required String optionC,
-      required String optionD,
+      Value<String?> optionC,
+      Value<String?> optionD,
+      Value<String?> optionE,
       required String correctAnswer,
       Value<String?> explanation,
       Value<String> difficulty,
@@ -3549,6 +3645,7 @@ typedef $$QuestionsTableCreateCompanionBuilder =
       Value<String> language,
       Value<bool> isPreviousYear,
       Value<String?> imagePath,
+      Value<String> topic,
     });
 typedef $$QuestionsTableUpdateCompanionBuilder =
     QuestionsCompanion Function({
@@ -3558,8 +3655,9 @@ typedef $$QuestionsTableUpdateCompanionBuilder =
       Value<String> question,
       Value<String> optionA,
       Value<String> optionB,
-      Value<String> optionC,
-      Value<String> optionD,
+      Value<String?> optionC,
+      Value<String?> optionD,
+      Value<String?> optionE,
       Value<String> correctAnswer,
       Value<String?> explanation,
       Value<String> difficulty,
@@ -3568,6 +3666,7 @@ typedef $$QuestionsTableUpdateCompanionBuilder =
       Value<String> language,
       Value<bool> isPreviousYear,
       Value<String?> imagePath,
+      Value<String> topic,
     });
 
 class $$QuestionsTableFilterComposer
@@ -3619,6 +3718,11 @@ class $$QuestionsTableFilterComposer
     builder: (column) => ColumnFilters(column),
   );
 
+  ColumnFilters<String> get optionE => $composableBuilder(
+    column: $table.optionE,
+    builder: (column) => ColumnFilters(column),
+  );
+
   ColumnFilters<String> get correctAnswer => $composableBuilder(
     column: $table.correctAnswer,
     builder: (column) => ColumnFilters(column),
@@ -3656,6 +3760,11 @@ class $$QuestionsTableFilterComposer
 
   ColumnFilters<String> get imagePath => $composableBuilder(
     column: $table.imagePath,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get topic => $composableBuilder(
+    column: $table.topic,
     builder: (column) => ColumnFilters(column),
   );
 }
@@ -3709,6 +3818,11 @@ class $$QuestionsTableOrderingComposer
     builder: (column) => ColumnOrderings(column),
   );
 
+  ColumnOrderings<String> get optionE => $composableBuilder(
+    column: $table.optionE,
+    builder: (column) => ColumnOrderings(column),
+  );
+
   ColumnOrderings<String> get correctAnswer => $composableBuilder(
     column: $table.correctAnswer,
     builder: (column) => ColumnOrderings(column),
@@ -3748,6 +3862,11 @@ class $$QuestionsTableOrderingComposer
     column: $table.imagePath,
     builder: (column) => ColumnOrderings(column),
   );
+
+  ColumnOrderings<String> get topic => $composableBuilder(
+    column: $table.topic,
+    builder: (column) => ColumnOrderings(column),
+  );
 }
 
 class $$QuestionsTableAnnotationComposer
@@ -3783,6 +3902,9 @@ class $$QuestionsTableAnnotationComposer
   GeneratedColumn<String> get optionD =>
       $composableBuilder(column: $table.optionD, builder: (column) => column);
 
+  GeneratedColumn<String> get optionE =>
+      $composableBuilder(column: $table.optionE, builder: (column) => column);
+
   GeneratedColumn<String> get correctAnswer => $composableBuilder(
     column: $table.correctAnswer,
     builder: (column) => column,
@@ -3814,6 +3936,9 @@ class $$QuestionsTableAnnotationComposer
 
   GeneratedColumn<String> get imagePath =>
       $composableBuilder(column: $table.imagePath, builder: (column) => column);
+
+  GeneratedColumn<String> get topic =>
+      $composableBuilder(column: $table.topic, builder: (column) => column);
 }
 
 class $$QuestionsTableTableManager
@@ -3850,8 +3975,9 @@ class $$QuestionsTableTableManager
                 Value<String> question = const Value.absent(),
                 Value<String> optionA = const Value.absent(),
                 Value<String> optionB = const Value.absent(),
-                Value<String> optionC = const Value.absent(),
-                Value<String> optionD = const Value.absent(),
+                Value<String?> optionC = const Value.absent(),
+                Value<String?> optionD = const Value.absent(),
+                Value<String?> optionE = const Value.absent(),
                 Value<String> correctAnswer = const Value.absent(),
                 Value<String?> explanation = const Value.absent(),
                 Value<String> difficulty = const Value.absent(),
@@ -3860,6 +3986,7 @@ class $$QuestionsTableTableManager
                 Value<String> language = const Value.absent(),
                 Value<bool> isPreviousYear = const Value.absent(),
                 Value<String?> imagePath = const Value.absent(),
+                Value<String> topic = const Value.absent(),
               }) => QuestionsCompanion(
                 id: id,
                 subjectId: subjectId,
@@ -3869,6 +3996,7 @@ class $$QuestionsTableTableManager
                 optionB: optionB,
                 optionC: optionC,
                 optionD: optionD,
+                optionE: optionE,
                 correctAnswer: correctAnswer,
                 explanation: explanation,
                 difficulty: difficulty,
@@ -3877,6 +4005,7 @@ class $$QuestionsTableTableManager
                 language: language,
                 isPreviousYear: isPreviousYear,
                 imagePath: imagePath,
+                topic: topic,
               ),
           createCompanionCallback:
               ({
@@ -3886,8 +4015,9 @@ class $$QuestionsTableTableManager
                 required String question,
                 required String optionA,
                 required String optionB,
-                required String optionC,
-                required String optionD,
+                Value<String?> optionC = const Value.absent(),
+                Value<String?> optionD = const Value.absent(),
+                Value<String?> optionE = const Value.absent(),
                 required String correctAnswer,
                 Value<String?> explanation = const Value.absent(),
                 Value<String> difficulty = const Value.absent(),
@@ -3896,6 +4026,7 @@ class $$QuestionsTableTableManager
                 Value<String> language = const Value.absent(),
                 Value<bool> isPreviousYear = const Value.absent(),
                 Value<String?> imagePath = const Value.absent(),
+                Value<String> topic = const Value.absent(),
               }) => QuestionsCompanion.insert(
                 id: id,
                 subjectId: subjectId,
@@ -3905,6 +4036,7 @@ class $$QuestionsTableTableManager
                 optionB: optionB,
                 optionC: optionC,
                 optionD: optionD,
+                optionE: optionE,
                 correctAnswer: correctAnswer,
                 explanation: explanation,
                 difficulty: difficulty,
@@ -3913,6 +4045,7 @@ class $$QuestionsTableTableManager
                 language: language,
                 isPreviousYear: isPreviousYear,
                 imagePath: imagePath,
+                topic: topic,
               ),
           withReferenceMapper: (p0) => p0
               .map((e) => (e.readTable(table), BaseReferences(db, table, e)))

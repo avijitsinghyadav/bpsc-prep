@@ -6,17 +6,19 @@ import 'package:bpsc_prep/features/quiz/presentation/pages/quiz_settings_page.da
 
 class StudyModePage extends StatelessWidget {
   final Chapter chapter;
+  final String? topic;
 
   const StudyModePage({
     super.key,
     required this.chapter,
+    this.topic,
   });
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text(chapter.name),
+        title: Text(topic ?? chapter.name),
       ),
       body: Padding(
         padding: const EdgeInsets.all(20),
@@ -46,6 +48,7 @@ class StudyModePage extends StatelessWidget {
                     builder: (_) => QuizPage(
                       chapter: chapter,
                       mode: StudyMode.practice,
+                      topic: topic,
                     ),
                   ),
                 );
@@ -66,6 +69,7 @@ class StudyModePage extends StatelessWidget {
                   MaterialPageRoute(
                     builder: (_) => QuizSettingsPage(
                       chapter: chapter,
+                      topic: topic,
                     ),
                   ),
                 );

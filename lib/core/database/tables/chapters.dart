@@ -1,9 +1,11 @@
 import 'package:drift/drift.dart';
 
+import 'subjects.dart';
+
 class Chapters extends Table {
   IntColumn get id => integer()();
 
-  IntColumn get subjectId => integer()();
+  IntColumn get subjectId => integer().references(Subjects, #id)();
 
   TextColumn get name => text()();
 

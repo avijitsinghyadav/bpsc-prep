@@ -2,7 +2,7 @@ import 'package:drift/drift.dart';
 import 'questions.dart';
 
 class QuestionProgress extends Table {
-  IntColumn get questionId => integer()();
+  IntColumn get questionId => integer().references(Questions, #id)();
 
   BoolColumn get attempted =>
       boolean().withDefault(const Constant(false))();

@@ -298,42 +298,61 @@ Ordered foundation-first. Each milestone is scoped to compile and run on its
 own; each targets roughly one coding session; no milestone mixes unrelated
 feature work.
 
-**M1 — Dead code & duplication cleanup (no behavior change).**
-Delete confirmed-dead files (§2.5), delete `features/home`'s unused
-domain/data layer, collapse the duplicate `appDatabaseProvider` into one
-location, collapse the duplicate `Chapter` model into one shared location,
-remove `database_constants.dart`. Goal: identical runtime behavior, smaller
-and unambiguous codebase to build on. Ends with the app compiling and running
-exactly as it does today.
+**Reordered per approval (2024 update): schema stabilizes first, then the
+importer that depends on it, then cleanup — with `QuestionLocalDataSource`
+explicitly preserved rather than removed, since it's slated to become the
+database access layer repositories call into later (M6).**
 
-**M2 — Drift schema fix: `topic` + foreign keys + migration.**
-Add a `topic` column to `Questions` (and thread it through `Chapters` or a new
-lightweight `Topics` table, whichever the actual navigation design calls for —
-worth a short design decision at the start of this milestone), add
-`.references(...)` constraints for every existing FK-shaped column, bump
-`schemaVersion` and add the corresponding `onUpgrade`/migration step in
-`AppDatabase`, regenerate `app_database.g.dart`. No importer or UI changes
-yet beyond what's needed to keep the app compiling against the new schema.
+**M1 — Drift schema stabilization.**
+Add `topic` support (new column on `Questions`), add `.references(...)`
+foreign-key constraints for every FK-shaped column across all eight tables,
+bump `schemaVersion` and add the corresponding migration, regenerate
+`app_database.g.dart`. Repositories and UI are untouched — this milestone is
+schema-only, and the app must compile and run exactly as it does today (still
+against dummy data everywhere except `Subjects`) once it's done.
 
-**M3 — Importer rewrite + reliable startup signal.**
-Rewrite `DatabaseImporter` to read `topic` (per M2's schema), batch-insert
-instead of row-by-row, and use the (currently dead) `DatasetMetadata` table as
-the single source of truth for "already imported." Expose import completion
-as a proper Riverpod provider (e.g. a `FutureProvider<void>` gating on
-`DatasetMetadata`), and wire `SplashPage` to actually await it instead of a
-fixed 2-second delay. Remove the leftover `print()` calls in this file as part
-of the same change (they're being rewritten anyway).
+**M2 — Database importer + real chapter/topic/question flow. (done, redefined
+mid-roadmap — see note below)**
+What actually shipped under this name, per explicit re-scoping at
+implementation time: `ImportQuestion`/`DatabaseImporter` now read and insert
+`topic` (schema bump v2→v3 forces a one-time reimport so already-imported
+devices actually get topic values, since the importer only ever imports
+once). `QuestionLocalDataSource` gained `getChaptersBySubject`,
+`getTopicsByChapter`, `getQuestionsByTopic` and is now the sole DB-access
+class behind new real `ChapterRepositoryImpl`/`QuestionRepositoryImpl`/
+`TopicRepositoryImpl` (this absorbs what M4 below had planned — done here
+instead, on explicit instruction). New Riverpod providers
+(`quiz_providers.dart`) replace inline repository instantiation in
+`ChapterListPage`/`QuizSettingsPage`/`QuizPage`. New `TopicListPage` inserted
+into navigation: Chapter List → Topic List (only when a chapter has
+topics) → Study Mode (unchanged) → Quiz Settings/Quiz. `dummy_questions.dart`/
+`dummy_chapters.dart` (quiz feature) are no longer referenced by anything
+(file deletion itself was declined when requested; they're orphaned on disk,
+candidates for M3).
+**Deferred, not done in this M2:** batch-insert (still row-by-row per
+transaction), `DatasetMetadata` as the "already imported" source of truth,
+and Riverpod-based startup gating (`SplashPage`'s fixed delay is unchanged).
+These were in the original M2 scope below this note but were explicitly
+excluded from the redefined scope — worth a follow-up milestone if still
+wanted.
+
+**M3 — Cleanup.**
+Delete confirmed-dead files (§2.5) — now also including the two orphaned quiz
+dummy-data files above, delete `features/home`'s unused domain/data layer,
+collapse the duplicate `appDatabaseProvider` into one location, collapse the
+duplicate `Chapter` model into one shared location (`features/subject`'s copy
+is unused — confirmed again during M2's audit), remove
+`database_constants.dart`, remove the now-fully-unimplemented
+`features/subject/data/repositories/chapter_repository_impl.dart` (0 bytes,
+still orphaned). Goal: identical runtime behavior otherwise, smaller and
+unambiguous codebase to build the remaining milestones on.
 
 **M4 — Real, DB-backed chapter and question repositories.**
-Replace `features/quiz`'s dummy-backed `ChapterRepositoryImpl` and
-`QuestionRepositoryImpl` with real implementations against `AppDatabase`
-(retiring the orphaned `QuestionLocalDataSource` by folding its logic in, or
-promoting it to be the thing the repository actually calls). Add
-`chapterRepositoryProvider`/`questionRepositoryProvider` following the same
-pattern already established by `subjectRepositoryProvider`. Delete the dummy
-data files once nothing references them. `ChapterListPage` switches from
-`StatelessWidget` + inline repository instantiation to `ConsumerWidget` +
-provider.
+Superseded — this work was pulled forward and completed inside the redefined
+M2 above (explicit instruction: "Implement repositories using
+QuestionLocalDataSource where appropriate" was part of M2's scope, not
+deferred to this milestone as originally planned). Nothing left to do here;
+skip straight to M5.
 
 **M5 — Riverpod-based quiz controller.**
 Introduce a real controller (where the empty `quiz_controller.dart` stub
@@ -351,7 +370,7 @@ replacing every remaining `Navigator.push`/`MaterialPageRoute` call. Decide
 and apply one consistent way of passing typed data through routes (e.g.
 route-level extra objects or ids resolved via provider) instead of
 `state.extra` casts scattered per-route. Delete the now-fully-dead
-`result_page.dart`/`review_page.dart` stubs if not already removed in M1.
+`result_page.dart`/`review_page.dart` stubs if not already removed in M3.
 
 **M7 — Progress & bookmark persistence.**
 Wire `QuestionProgress` (attempted/correct/attempt counts) and `Bookmarks`
@@ -370,9 +389,9 @@ letting this one grow past a session.
 
 **M9 — Test coverage pass.**
 Add widget tests for the now-stable core flow (home → subject → chapter list
-→ quiz → result) and unit tests for the repositories/controller introduced in
-M3–M5. `test/` is currently empty; this is the first pass, not exhaustive
-coverage.
+→ topic list → quiz → result) and unit tests for the importer/repositories/
+controller introduced in M2 and M5 (M4 was absorbed into M2). `test/` is
+currently empty; this is the first pass, not exhaustive coverage.
 
 **M10 — Lint/deprecation/polish pass.**
 Replace remaining deprecated API usage (`.withOpacity` in `study_mode_page.dart`),
